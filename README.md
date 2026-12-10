@@ -2597,7 +2597,7 @@ Testes: `test_chat_answer.py` (24), cobrindo citações, `found: false`, trechos
 <details>
   <summary><strong>Apresentação do TG</strong></summary>
 
-  Como tema para a apresentação do TG, foi escolhido o conteúdo de Machine Learning desenvolvido no semestre anterior, considerando a afinidade e a experiência adquirida com o tema.
+  Como tema para a apresentação do TG, foi escolhido o conteúdo de IA Preditiva desenvolvido no ultimo semestre, considerando a afinidade e a experiência adquirida com o tema aprovado pela banca no dia 09/12/2026.
 
   **Materiais, documentação e artigo:** [Repositório Akpedia – GitHub](https://github.com/mariinetic/portfolio-tgbd-fatec/tree/main/docs/6-akpedia)
 
