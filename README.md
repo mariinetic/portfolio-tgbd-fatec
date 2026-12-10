@@ -1,4 +1,4 @@
-<img width="1006" height="328" alt="image" src="https://github.com/user-attachments/assets/db9391d5-e06d-45b9-a2f0-66c1a56f9020" />
+<img width="1006" height="328" alt="Screenshot 2026-12-10 084821" src="https://github.com/user-attachments/assets/2fce0458-be02-48b9-b7cb-aac99998bb2e" />
 
 
 Atualmente curso graduação em **Banco de Dados** na **FATEC São José dos Campos**, com previsão de conclusão em 2026. Escolhi a FATEC em busca de uma formação sólida e orientada à prática, fortalecendo minha base para atuar na área de tecnologia.
