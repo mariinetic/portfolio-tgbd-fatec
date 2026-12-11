@@ -88,29 +88,36 @@ Sou apaixonada por inteligência artificial, desenvolvimento de software e dados
 
 ![Brown Minimalist Welcome Message X_Twitter Header](docs/comum/img/02.png)
 
-# Portfólio de Projetos Integradores (API)
+<div align="center">
 
-## Visão geral
+<details>
+  <summary><strong>Visão geral dos projetos</strong></summary>
+  <br>
 
-| Semestre | Projeto | Parceiro | Time | Meu papel | Stack principal | Repositório |
-|---|---|---|---|---|---|---|
-| [1º · 2024](#sem1) | Calculadora Científica | FATEC SJC | DenariusData | Desenvolvedora | TypeScript | [API-1sem](https://github.com/DenariusData/API-1sem) |
-| [2º · 2024](#sem2) | PACER | FATEC SJC | DenariusData | Desenvolvedora | Java, JavaFX, MySQL | [API-2SEM](https://github.com/DenariusData/API-2SEM) |
-| [3º · 2025](#sem3) | TimeSync (Sistema de Ponto) | Altave | Vortek | PO e desenvolvedora full-stack | Java, Spring Boot, Angular, MySQL | [API3Sem](https://github.com/Vortek-API/API3Sem) |
-| [4º · 2025](#sem4) | CIMOB | Prefeitura de SJC | Vortek | PO e desenvolvedora full-stack | Vue.js, Spring Boot, Oracle, Redis | [Cimob-parent](https://github.com/Vortek-API/Cimob-parent) |
-| [5º · 2026](#sem5) | SCARS | SIATT | Steam Ducks | Desenvolvedora (Dev e DevOps) | Vue.js, Django, PostgreSQL, Grafana, K6 | [strategic-cost-analytics](https://github.com/Steam-Ducks/strategic-cost-analytics) |
-| [6º · 2026](#sem6) | Akpedia | Akaer | Steam Ducks | Responsável pelo ML, com apoio no backend | Python, FastAPI, Java, Spring Boot, pgvector | [akpedia](https://github.com/Steam-Ducks/akpedia) |
+| Semestre | Projeto | Parceiro | Meu papel | Repositório |
+|:---:|:---:|:---:|:---:|:---:|
+| [1º · 2024](#sem1) | Calculadora Científica | FATEC | Desenvolvedora | [API-1sem](https://github.com/DenariusData/API-1sem) |
+| [2º · 2024](#sem2) | PACER | FATEC | Desenvolvedora | [API-2SEM](https://github.com/DenariusData/API-2SEM) |
+| [3º · 2025](#sem3) | TimeSync | Altave | Product Owner e full-stack | [API3Sem](https://github.com/Vortek-API/API3Sem) |
+| [4º · 2025](#sem4) | CIMOB | Prefeitura de SJC | Product Owner e full-stack | [Cimob-parent](https://github.com/Vortek-API/Cimob-parent) |
+| [5º · 2026](#sem5) | SCARS | SIATT | Desenvolvimento e DevOps | [strategic-cost-analytics](https://github.com/Steam-Ducks/strategic-cost-analytics) |
+| [6º · 2026](#sem6) | Akpedia | Akaer | ML e apoio no backend | [akpedia](https://github.com/Steam-Ducks/akpedia) |
 
-## Como ler os níveis de competência
+</details>
 
-Cada hard skill e cada soft skill traz um dos três níveis abaixo. O nível vale para o fim daquele semestre, então a mesma competência pode subir de um semestre para o outro.
+<details>
+  <summary><strong>Como ler os níveis de competência</strong></summary>
+  <br>
 
-| Nível | Em hard skill | Em soft skill |
-|---|---|---|
-| **Uso com ajuda** | Uso a tecnologia com orientação de colegas, do professor ou de tutoriais passo a passo. | Pratico a competência quando outra pessoa conduz. |
-| **Uso com autonomia** | Resolvo sozinha os problemas do dia a dia com a tecnologia. | Pratico a competência por iniciativa própria, sem depender de outra pessoa. |
-| **Referência** | Defino o padrão que o time segue e oriento outras pessoas. | Conduzo outras pessoas naquela competência. |
+| Nível | Hard skill | Soft skill |
+|:---:|:---|:---|
+| **Uso com ajuda** | Uso com orientação de colegas, do professor ou de tutoriais. | Pratico quando outra pessoa conduz. |
+| **Uso com autonomia** | Resolvo sozinha os problemas do dia a dia. | Pratico por iniciativa própria. |
+| **Referência** | Defino o padrão do time e oriento outras pessoas. | Conduzo outras pessoas na competência. |
 
+</details>
+
+</div>
 
 ---
 <a id="sem1"></a>
@@ -123,9 +130,7 @@ Cada hard skill e cada soft skill traz um dos três níveis abaixo. O nível val
 
 **Empresa Parceira:** FATEC São José dos Campos — requisitos apresentados pelo professor responsável pela disciplina de Algoritmos, que assumiu o papel de cliente final.
 
-> **Papel:** desenvolvedora · **Time:** DenariusData (9 pessoas) · **Sprints:** 4 · **Repositório:** [DenariusData/API-1sem](https://github.com/DenariusData/API-1sem)  
-> **Escopo entregue:** função `eq2grau` (Bhaskara), raiz quadrada iterativa e apoio na estrutura do menu principal; também contribuí com fatorial, juros simples e compostos e conversões de base.  
-> **Fora do meu escopo:** operações básicas (soma, subtração, multiplicação e divisão) e concatenação de strings, feitas por outros integrantes.
+**Papel:** desenvolvedora · **Equipe:** DenariusData, 9 pessoas · **Sprints:** 4
 
 Aplicação de terminal com operações matemáticas, conversões numéricas e validação de entrada — desenvolvida ao longo do 1º semestre, evoluindo de VisualG até TypeScript.
 
@@ -138,7 +143,7 @@ Aplicação de terminal com operações matemáticas, conversões numéricas e v
 </p>
 
 <details>
-  <summary>Detalhes do projeto</summary>
+  <summary><strong>Detalhes do projeto</strong></summary>
 
 ![Brown Minimalist Welcome Message X_Twitter Header](docs/comum/img/03.png)
 
@@ -149,6 +154,10 @@ Este projeto foi desenvolvido no primeiro semestre de 2024 em parceria com a FAT
 **Problema:** Alunos da disciplina de Algoritmos tinham dificuldade em realizar operações matemáticas complexas e conversões entre diferentes bases numéricas (binário, octal, decimal, hexadecimal) sem uma ferramenta de apoio prática e unificada. Sem um sistema dedicado, esses cálculos eram feitos manualmente, o que aumentava a chance de erros e tornava o aprendizado menos eficiente.
 
 **Solução:** uma calculadora científica com interface textual capaz de executar múltiplas operações em uma única execução — operações básicas (soma, subtração, multiplicação e divisão), cálculo de fatorial, resolução de equações do segundo grau (Bhaskara) e conversões entre bases numéricas. Também foram implementados cálculos financeiros como juros simples e compostos.
+
+**Escopo entregue:** função `eq2grau` (Bhaskara), raiz quadrada iterativa e apoio na estrutura do menu principal; também contribuí com fatorial, juros simples e compostos e conversões de base.
+
+**Fora do meu escopo:** operações básicas (soma, subtração, multiplicação e divisão) e concatenação de strings, feitas por outros integrantes.
 
 <h2 align="center">Tecnologias</h2>
 
@@ -168,7 +177,7 @@ Este projeto foi desenvolvido no primeiro semestre de 2024 em parceria com a FAT
 
 
 <details>
-<summary>Integração de todas as funcionalidades no menu principal</summary>
+<summary><strong>Integração de todas as funcionalidades no menu principal</strong></summary>
   
 <br>
 
@@ -199,7 +208,7 @@ A função menuGeral é o núcleo da aplicação, responsável por manter o cicl
 </details>
 
 <details>
-  <summary>Função de cálculo de segundo grau (Bhaskara)</summary>
+  <summary><strong>Função de cálculo de segundo grau (Bhaskara)</strong></summary>
 
   <br>
   
@@ -274,9 +283,7 @@ Um ponto importante foi a decisão de não utilizar Math.sqrt(), implementando m
 
 **Empresa Parceira:** FATEC São José dos Campos — requisitos apresentados pelo professor responsável, que assumiu o papel de cliente final.
 
-> **Papel:** desenvolvedora · **Time:** DenariusData (8 pessoas) · **Sprints:** 4 · **Repositório:** [DenariusData/API-2SEM](https://github.com/DenariusData/API-2SEM)  
-> **Escopo entregue:** tela de login e recuperação de senha, modelagem do banco MySQL, refatoração das telas em JavaFX e telas do aluno (avaliação dos colegas e calendário de sprints).  
-> **Fora do meu escopo:** camada de modelos e DAOs e telas do professor (relatórios, grupos e critérios), feitas por outros integrantes; papéis de Product Owner (Larissa Claro) e Scrum Master (Rafael Slivka).
+**Papel:** desenvolvedora · **Equipe:** DenariusData, 8 pessoas · **Sprints:** 4
 
 Aplicação desktop desenvolvida no 2º semestre com Java, uma solução para aprimorar o processo de avaliação de competências no PACER, dentro da metodologia de Aprendizagem por Projetos Integrados.
 
@@ -289,7 +296,7 @@ Aplicação desktop desenvolvida no 2º semestre com Java, uma solução para ap
 </p>
 
 <details>
-  <summary>Detalhes do projeto</summary>
+  <summary><strong>Detalhes do projeto</strong></summary>
 
 ![Brown Minimalist Welcome Message X_Twitter Header](docs/comum/img/03.png)
 
@@ -298,6 +305,10 @@ Aplicação desktop desenvolvida no 2º semestre com Java, uma solução para ap
 **Problema:** O processo de avaliação entre membros de equipe era inteiramente manual — realizado em papel ou planilhas — e tornava os dados difíceis de organizar, comparar e analisar. Professores não tinham como visualizar rapidamente o desempenho individual de alunos ao longo das Sprints, e os próprios alunos não tinham acesso a um histórico estruturado das suas avaliações.
 
 **Solução:** Desenvolvimento de um sistema desktop em Java com JavaFX para avaliação entre membros de equipes ao final de cada Sprint, com armazenamento seguro em banco de dados MySQL e geração de relatórios com médias por aluno e por grupo. Entre as funcionalidades estão gerenciamento de grupos, personalização de critérios de avaliação, controle automático do calendário de Sprints e autenticação de usuários.
+
+**Escopo entregue:** tela de login e recuperação de senha, modelagem do banco MySQL, refatoração das telas em JavaFX e telas do aluno (avaliação dos colegas e calendário de sprints).
+
+**Fora do meu escopo:** camada de modelos e DAOs e telas do professor (relatórios, grupos e critérios), feitas por outros integrantes; papéis de Product Owner (Larissa Claro) e Scrum Master (Rafael Slivka).
 
 <h2 align="center">Tecnologias</h2>
 
@@ -319,7 +330,7 @@ Aplicação desktop desenvolvida no 2º semestre com Java, uma solução para ap
 <img width="930" height="163" alt="image" src="docs/comum/img/04.png" />
 
 <details>
-  <summary>Implementação da tela de login e redefinição de senha</summary>
+  <summary><strong>Implementação da tela de login e redefinição de senha</strong></summary>
 
 Desenvolvi a tela de login como ponto de entrada da aplicação, responsável pela autenticação e pelo controle de acesso. Construí a interface com JavaFX e Scene Builder, separando a camada visual (FXML) da lógica de controle (Controller).
 
@@ -334,7 +345,7 @@ O controller de recuperação de senha implementa validação em tempo real no c
 </details>
 
 <details>
-  <summary>Implementação da Modelagem de banco de dados</summary>
+  <summary><strong>Implementação da Modelagem de banco de dados</strong></summary>
 
 O banco de dados foi modelado seguindo o modelo relacional, com entidades para aluno (RA, nome, email, senha), grupo, professor, avaliação, critérios e sprint, com relacionamentos bem definidos para garantir integridade dos dados e consultas eficientes por aluno, sprint ou critério.
 
@@ -347,7 +358,7 @@ O diagrama entidade-relacionamento que elaborei mostra a avaliação ligada duas
 </details>
 
 <details>
-<summary><b>Refatoração das Telas</b></summary>
+<summary><strong>Refatoração das Telas</strong></summary>
 
 Todas as telas da aplicação foram refeitas em JavaFX, com foco na experiência do usuário.
 
@@ -434,9 +445,7 @@ Todas as telas da aplicação foram refeitas em JavaFX, com foco na experiência
 
 **Empresa Parceira:** Altave — empresa de tecnologia com foco em monitoramento e segurança.
 
-> **Papel:** Product Owner e desenvolvedora full-stack · **Time:** Vortek (9 pessoas) · **Sprints:** 4 · **Repositório:** [Vortek-API/API3Sem](https://github.com/Vortek-API/API3Sem)  
-> **Escopo entregue:** gestão do backlog no Jira, telas de empresas, colaboradores, pontos e histórico de pontos (Angular), endpoint de retorno detalhado dos pontos (Spring), modelagem inicial do banco MySQL e repositório de documentação.  
-> **Fora do meu escopo:** tela de dashboards e a maior parte dos endpoints do backend (empresas, colaboradores, registros de ponto, login e recuperação de senha), feitos por outros integrantes.
+**Papel:** Product Owner e desenvolvedora full-stack · **Equipe:** Vortek, 9 pessoas · **Sprints:** 4
 
 O TimeSync (Sistema de Ponto) é uma aplicação web projetada para gerenciar o controle de ponto de funcionários em empresas terceirizadas. A plataforma oferece uma solução eficiente para o registro e o acompanhamento das horas trabalhadas, otimizando a administração de equipes e assegurando maior precisão nos dados.
 
@@ -450,7 +459,7 @@ O TimeSync (Sistema de Ponto) é uma aplicação web projetada para gerenciar o 
 
 
 <details>
-<summary>Detalhes do projeto</summary>
+<summary><strong>Detalhes do projeto</strong></summary>
 
 ![Brown Minimalist Welcome Message X_Twitter Header](docs/comum/img/03.png)
 
@@ -459,6 +468,10 @@ O TimeSync (Sistema de Ponto) é uma aplicação web projetada para gerenciar o 
 **Problema:** Os gestores da Altave não tinham como acompanhar em tempo real as horas trabalhadas pelos funcionários terceirizados. O registro era feito em papel ou planilhas descentralizadas, tornando a consolidação de dados lenta, sujeita a erros e inviável para a geração de relatórios confiáveis de horas por colaborador, empresa ou período.
 
 **Solução:** Sistema web para registro, armazenamento e análise de dados de presença em tempo real, com autenticação por perfil, filtros dinâmicos por colaborador, empresa e período, geração de relatórios exportáveis e espelho de ponto por funcionário.
+
+**Escopo entregue:** gestão do backlog no Jira, telas de empresas, colaboradores, pontos e histórico de pontos (Angular), endpoint de retorno detalhado dos pontos (Spring), modelagem inicial do banco MySQL e repositório de documentação.
+
+**Fora do meu escopo:** tela de dashboards e a maior parte dos endpoints do backend (empresas, colaboradores, registros de ponto, login e recuperação de senha), feitos por outros integrantes.
 
 <h2 align="center">Tecnologias</h2>
 
@@ -476,7 +489,7 @@ O TimeSync (Sistema de Ponto) é uma aplicação web projetada para gerenciar o 
 <img width="930" height="163" alt="image" src="docs/comum/img/04.png" />
 
 <details>
-<summary>Tela de colaboradores e Tela de espelho de ponto</summary>
+<summary><strong>Tela de colaboradores e Tela de espelho de ponto</strong></summary>
 
 No frontend, desenvolvi com Angular e TypeScript as telas de empresas e de colaboradores (cadastro, edição, exclusão e filtro por empresa), a tela de pontos com filtros e a tela de histórico de pontos, com componentes reutilizáveis para formulários, tabelas filtráveis e paginação.
 
@@ -493,7 +506,7 @@ Utilizei Angular Services para integração com APIs RESTful, Reactive Forms par
 </details>
 
 <details>
-<summary>Modelagem inicial do banco</summary>
+<summary><strong>Modelagem inicial do banco</strong></summary>
 
 <img width="1046" height="582" alt="image" src="docs/3-timesync/img/06.png" />
 
@@ -502,7 +515,7 @@ Fui responsável pela arquitetura e modelagem do banco de dados relacional com M
 </details>
  
 <details>
-<summary>Java e Spring Framework no Backend (Tela de espelho de ponto)</summary>
+<summary><strong>Java e Spring Framework no Backend (Tela de espelho de ponto)</strong></summary>
 
 <img width="1856" height="938" alt="image" src="docs/3-timesync/img/07.png" />
 
@@ -513,7 +526,7 @@ No backend, utilizei Java e Spring Framework para desenvolver APIs RESTful com a
 </details>
 
 <details>
-<summary>Product Owner: Definição de Prioridades, Organização do Backlog e Alinhamento com a Empresa</summary>
+<summary><strong>Product Owner: Definição de Prioridades, Organização do Backlog e Alinhamento com a Empresa</strong></summary>
   
 Assumi a função de Product Owner, atuando na gestão do backlog, definição de prioridades e mediação entre o time técnico e as partes interessadas. Elaborei user stories detalhadas com critérios de aceitação claros, utilizando Jira para organização e acompanhamento de métricas de produtividade.
 
@@ -526,7 +539,7 @@ Assumi a função de Product Owner, atuando na gestão do backlog, definição d
 </details>
 
 <details>
-<summary>Definição de todo o protótipo da aplicação</summary>
+<summary><strong>Definição de todo o protótipo da aplicação</strong></summary>
 
 <img width="1187" height="861" alt="image" src="docs/3-timesync/img/10.png" />
 
@@ -596,10 +609,7 @@ Assumi a função de Product Owner, atuando na gestão do backlog, definição d
 
 **Empresa Parceira:** Prefeitura de São José dos Campos — projeto voltado ao monitoramento de mobilidade urbana com dados de radares de trânsito.
 
-> **Papel:** Product Owner e desenvolvedora full-stack · **Time:** Vortek (8 pessoas) · **Sprints:** 3, precedidas de uma semana de planning · **Repositório:** [Vortek-API/Cimob-parent](https://github.com/Vortek-API/Cimob-parent)  
-> **Escopo entregue:** gestão do backlog (16 histórias em três sprints, com capacidade estimada de 38, 27 e 34 story points); prototipação das telas no Figma; telas de login, recuperação de senha, indicadores, logs, administrador e criação de eventos (Vue.js); autenticação com JWT e Spring Security e formatação das mensagens de alerta do Telegram (Spring Boot); documentação do projeto.  
-> **Fora do meu escopo:** integração do dashboard com o backend, mapa de regiões, indicadores por radar e eventos no mapa (frontend), o bot e o serviço de envio do Telegram e a maior parte do backend, feitos por outros integrantes.  
-> **Observação de segurança:** o arquivo `cimob/src/main/resources/application.example.properties` do repositório do backend traz valores de exemplo para a senha do banco e para o segredo JWT. O correto é deixar essas chaves sem valor e lê-las de variáveis de ambiente. Como não tenho mais acesso de escrita aos repositórios da Vortek, não consegui fazer essa correção.
+**Papel:** Product Owner e desenvolvedora full-stack · **Equipe:** Vortek, 8 pessoas · **Sprints:** 3, precedidas de uma semana de planning
 
 O CIMOB (Controle Inteligente de Mobilidade) é uma plataforma web para análise e visualização de dados de radares de trânsito de São José dos Campos em tempo real, com dashboards interativos, mapas georreferenciados e alertas automáticos.
 
@@ -612,7 +622,7 @@ O CIMOB (Controle Inteligente de Mobilidade) é uma plataforma web para análise
 </p>
 
 <details>
-  <summary>Detalhes do projeto</summary>
+  <summary><strong>Detalhes do projeto</strong></summary>
 
 ![Brown Minimalist Welcome Message X_Twitter Header](docs/comum/img/03.png)
 
@@ -621,6 +631,12 @@ O CIMOB (Controle Inteligente de Mobilidade) é uma plataforma web para análise
 **Problema:** Os dados coletados pelos radares de trânsito de São José dos Campos ficavam dispersos em sistemas isolados, sem uma interface centralizada que permitisse aos gestores monitorar indicadores em tempo real, identificar situações críticas de mobilidade ou receber alertas automáticos. A análise era manual, lenta e reativa.
 
 **Solução:** Sistema web com dashboards interativos atualizados em tempo real, visualização georreferenciada de radares e pontos de ônibus, painel administrativo com logs e gerenciamento de usuários, e integração com Telegram para alertas automáticos quando indicadores atingem nível crítico.
+
+**Escopo entregue:** gestão do backlog (16 histórias em três sprints, com capacidade estimada de 38, 27 e 34 story points); prototipação das telas no Figma; telas de login, recuperação de senha, indicadores, logs, administrador e criação de eventos (Vue.js); autenticação com JWT e Spring Security e formatação das mensagens de alerta do Telegram (Spring Boot); documentação do projeto.
+
+**Fora do meu escopo:** integração do dashboard com o backend, mapa de regiões, indicadores por radar e eventos no mapa (frontend), o bot e o serviço de envio do Telegram e a maior parte do backend, feitos por outros integrantes.
+
+**Observação de segurança:** o arquivo `cimob/src/main/resources/application.example.properties` do repositório do backend traz valores de exemplo para a senha do banco e para o segredo JWT. O correto é deixar essas chaves sem valor e lê-las de variáveis de ambiente. Como não tenho mais acesso de escrita aos repositórios da Vortek, não consegui fazer essa correção.
 
 <h2 align="center">Tecnologias</h2>
 
@@ -641,7 +657,7 @@ O CIMOB (Controle Inteligente de Mobilidade) é uma plataforma web para análise
 <img width="930" height="163" alt="image" src="docs/comum/img/04.png" />
 
 <details>
-<summary>Planejamento do projeto e protótipos de telas</summary>
+<summary><strong>Planejamento do projeto e protótipos de telas</strong></summary>
 
 Antes de iniciar o desenvolvimento, criei os wireframes e o design inicial de cada interface no Figma, e depois desenvolvi parte das telas em Vue.js. O protótipo completo está disponível [aqui](https://www.figma.com/design/ODP0OoiQv6W4ddHt4jUGQn/CIMOB---API-4%C2%B0-Semestre?m=auto&t=F8g6PwKNA3BmtShf-6).
 
@@ -650,7 +666,7 @@ A aplicação foi construída com Vue.js e TypeScript usando a Composition API, 
 </details>
 
 <details>
-<summary>Documentação do projeto</summary>
+<summary><strong>Documentação do projeto</strong></summary>
 
 Fui responsável pela produção de toda a documentação do projeto em um repositório dedicado: manual do usuário, guia de instalação, apresentações das sprints e vídeos de evolução do sistema.
 
@@ -661,7 +677,7 @@ Fui responsável pela produção de toda a documentação do projeto em um repos
 </details>
 
 <details>
-<summary>Product Owner: Definição de Prioridades, Organização do Backlog e Alinhamento com a Empresa</summary>
+<summary><strong>Product Owner: Definição de Prioridades, Organização do Backlog e Alinhamento com a Empresa</strong></summary>
   
 Assumi novamente a função de Product Owner, com gestão do backlog, elaboração de user stories detalhadas e alinhamento com o cliente. O [backlog](https://github.com/Vortek-API/Cimob-parent#o-produto) teve 16 histórias distribuídas em três sprints, com capacidade estimada de 38, 27 e 34 story points e DoR e DoD definidos para cada história. As apresentações que conduzi em cada sprint registram esse trabalho:
 - [Sprint 1](https://github.com/Vortek-API/cimob-docs/blob/main/CIMOB%20-%20V1.pptx)
@@ -671,7 +687,7 @@ Assumi novamente a função de Product Owner, com gestão do backlog, elaboraç�
 </details>
 
 <details>
-<summary>Telas do frontend</summary>
+<summary><strong>Telas do frontend</strong></summary>
 
 As telas abaixo seguem o protótipo que fiz no Figma. No código, desenvolvi login e cadastro, recuperação de senha, a tela de indicadores, logs e administrador e a criação de eventos; o mapa e a integração do dashboard com o backend foram feitos por outros integrantes.
 
@@ -709,7 +725,7 @@ As telas abaixo seguem o protótipo que fiz no Figma. No código, desenvolvi log
 </details>
 
 <details>
-<summary>Formatação dos alertas no Telegram</summary>
+<summary><strong>Formatação dos alertas no Telegram</strong></summary>
 
 O bot e o serviço de envio para o Telegram foram criados por outro integrante (VTK-119). Minha parte foi a formatação das mensagens no agendador de alertas (`IndicadorScheduler`), que dispara a cada 5 minutos para todos os indicadores de todas as regiões: cada mensagem, em Markdown, traz o nível de severidade (Normal, Atenção, Crítico), emoji, barra de progresso visual, região, horário e recomendação de ação.
 
@@ -781,9 +797,7 @@ As duas primeiras imagens mostram, para contexto, o serviço e o controller de e
 
 **Empresa Parceira:** SIATT — empresa de defesa e sistemas de alta tecnologia.
 
-> **Papel:** desenvolvedora nas trilhas de Desenvolvimento e DevOps · **Time:** Steam Ducks (9 pessoas) · **Sprints:** 3, precedidas de uma semana de planning · **Repositório:** [Steam-Ducks/strategic-cost-analytics](https://github.com/Steam-Ducks/strategic-cost-analytics)  
-> **Escopo entregue:** telas analíticas em Vue.js (Materiais, Horas, Consolidada e componentes derivados), monitoramento com Prometheus, Alertmanager e Grafana e testes de carga e de fumaça com K6 no CI/CD.  
-> **Fora do meu escopo:** trilha de qualidade (responsabilidade de outra pessoa do time), backend Django e banco PostgreSQL (outros integrantes).
+**Papel:** desenvolvedora nas trilhas de Desenvolvimento e DevOps · **Equipe:** Steam Ducks, 9 pessoas · **Sprints:** 3, precedidas de uma semana de planning
 
 O SCARS é uma solução analítica voltada à consolidação e visualização de custos de projetos estratégicos, com um Data Warehouse capaz de integrar e organizar dados para análises multidimensionais de apoio à tomada de decisão.
 
@@ -796,7 +810,7 @@ O SCARS é uma solução analítica voltada à consolidação e visualização d
 </p>
 
 <details>
-  <summary>Detalhes do projeto</summary>
+  <summary><strong>Detalhes do projeto</strong></summary>
 
 ![Brown Minimalist Welcome Message X_Twitter Header](docs/comum/img/03.png)
 
@@ -805,6 +819,10 @@ O SCARS é uma solução analítica voltada à consolidação e visualização d
 **Problema:** As informações de custos dos projetos da SIATT ficavam distribuídas em planilhas e sistemas isolados, sem histórico estruturado, rastreabilidade ou visão consolidada. Isso dificultava análises comparativas entre projetos, acompanhamento orçamentário e a tomada de decisão baseada em dados concretos.
 
 **Solução:** Projeto e implementação de um Data Warehouse com análise multidimensional (tempo, programa, projeto, material, colaborador e situação financeira), com dashboards analíticos para visualização de KPIs, evolução temporal de custos e rankings de materiais por projeto.
+
+**Escopo entregue:** telas analíticas em Vue.js (Materiais, Horas, Consolidada e componentes derivados), monitoramento com Prometheus, Alertmanager e Grafana e testes de carga e de fumaça com K6 no CI/CD.
+
+**Fora do meu escopo:** trilha de qualidade (responsabilidade de outra pessoa do time), backend Django e banco PostgreSQL (outros integrantes).
 
 <h2 align="center">Tecnologias</h2>
 
@@ -827,7 +845,7 @@ O SCARS é uma solução analítica voltada à consolidação e visualização d
 
 
 <details>
-  <summary><h3>Trilha de Desenvolvimento</h3></summary>
+  <summary><strong>Trilha de Desenvolvimento</strong></summary>
 
 <details>
   <summary><strong>Tela de Materiais</strong></summary>
@@ -1046,7 +1064,7 @@ Para garantir transparência e confiabilidade das informações apresentadas, ad
 </details>
 
 <details>
-  <summary><h3>Trilha de DevOps</h3></summary>
+  <summary><strong>Trilha de DevOps</strong></summary>
 
 <details>
   <summary><strong>Monitoramento</strong></summary>
@@ -1119,8 +1137,9 @@ Os dois documentos foram entregues ao cliente e ao time de DevOps e, por contere
 </details>
 
 </details>
+
 <details>
-  <summary><h3>Correções e melhorias extras</h3></summary>
+  <summary><strong>Correções e melhorias extras</strong></summary>
 
 Além das funcionalidades principais, realizei diversos ajustes técnicos, correções e melhorias de qualidade ao longo do desenvolvimento da aplicação — tanto no backend quanto no frontend — garantindo estabilidade, segurança e aderência às boas práticas de engenharia de software.
 
@@ -1260,10 +1279,7 @@ Assim como no backend, esses ajustes garantiram que a aplicação frontend evolu
 
 **Empresa Parceira:** Akaer — empresa brasileira de engenharia e tecnologia voltada aos setores aeronáutico, espacial e de defesa.
 
-> **Papel:** desenvolvedora, responsável pela trilha de ML (akpedia-ml) e apoio no backend (akpedia-server) · **Time:** Steam Ducks (5 pessoas) · **Sprints:** 3, precedidas de uma semana de planning · **Repositório:** [Steam-Ducks/akpedia](https://github.com/Steam-Ducks/akpedia)  
-> **Escopo entregue:** no ML, escolha do modelo de embedding, extração de texto e chunking, rota de análise com sugestão de título, descrição e categoria, worker de indexação e endpoint de resposta do chat; no backend, rota de arquivos, resposta de busca, fluxo de aprovação, permissões por setor, envio de e-mail, aviso de vazamento e recuperação de trechos para o chat.  
-> **Fora do meu escopo:** frontend (akpedia-client), cadastro e login com Keycloak, termos de uso e consentimento, área administrativa e auditoria, a primeira rota de processamento e a de embedding da consulta no akpedia-ml e a recuperação de documentos travados no worker, feitos por outros integrantes; papéis de Product Owner (Rafaella Cruz) e Scrum Master (Felipe Reis).  
-> **Divisão do trabalho:** para ganhar velocidade, o time dividiu as frentes pela facilidade de cada pessoa; fiquei responsável pelo ML e dei suporte no backend ao Carlos Daniel, responsável por ele.
+**Papel:** responsável pelo ML, com apoio no backend · **Equipe:** Steam Ducks, 5 pessoas · **Sprints:** 3, precedidas de uma semana de planning
 
 O Akpedia é uma solução automatizada para classificação de documentos técnicos, desenvolvida para organizar e facilitar o gerenciamento de grandes volumes de documentação ao longo do ciclo de vida dos projetos.
 
@@ -1275,16 +1291,8 @@ O Akpedia é uma solução automatizada para classificação de documentos técn
   </a>
 </p>
 
-<p align="center">
-  <img width="32%" alt="Busca semântica do Akpedia" src="docs/6-akpedia/img/akpedia-busca.jpg" />
-  <img width="32%" alt="Visualizador do documento no Akpedia" src="docs/6-akpedia/img/akpedia-visualizador.jpg" />
-  <img width="32%" alt="Chat com IA do Akpedia citando a fonte" src="docs/6-akpedia/img/akpedia-chat.jpg" />
-  <br/>
-  <em>Busca semântica, visualizador do documento (servido pela rota de arquivo com suporte a <code>Range</code>) e chat que responde citando a fonte. Capturas do manual do usuário do projeto.</em>
-</p>
-
 <details>
-  <summary>Detalhes do projeto</summary>
+  <summary><strong>Detalhes do projeto</strong></summary>
 
 ![Brown Minimalist Welcome Message X_Twitter Header](docs/comum/img/03.png)
 
@@ -1293,6 +1301,20 @@ O Akpedia é uma solução automatizada para classificação de documentos técn
 **Problema:** Os documentos técnicos ficavam espalhados em pastas e em formatos diferentes, como PDF, Word e Excel, e encontrar um arquivo dependia de saber o nome dele ou a palavra exata usada no texto. A classificação era manual, demorada e sujeita a inconsistências.
 
 **Solução:** Uma base de documentos com busca pelo sentido do texto (busca semântica), sugestão automática de título, descrição e categoria no envio, fluxo de aprovação, acesso por setor e um chat que responde às perguntas citando os documentos de onde tirou a resposta.
+
+**Escopo entregue:** no ML, escolha do modelo de embedding, extração de texto e chunking, rota de análise com sugestão de título, descrição e categoria, worker de indexação e endpoint de resposta do chat; no backend, rota de arquivos, resposta de busca, fluxo de aprovação, permissões por setor, envio de e-mail, aviso de vazamento e recuperação de trechos para o chat.
+
+**Fora do meu escopo:** frontend (akpedia-client), cadastro e login com Keycloak, termos de uso e consentimento, área administrativa e auditoria, a primeira rota de processamento e a de embedding da consulta no akpedia-ml e a recuperação de documentos travados no worker, feitos por outros integrantes; papéis de Product Owner (Rafaella Cruz) e Scrum Master (Felipe Reis).
+
+**Divisão do trabalho:** para ganhar velocidade, o time dividiu as frentes pela facilidade de cada pessoa; fiquei responsável pelo ML e dei suporte no backend ao Carlos Daniel, responsável por ele.
+
+<p align="center">
+  <img width="32%" alt="Busca semântica do Akpedia" src="docs/6-akpedia/img/akpedia-busca.jpg" />
+  <img width="32%" alt="Visualizador do documento no Akpedia" src="docs/6-akpedia/img/akpedia-visualizador.jpg" />
+  <img width="32%" alt="Chat com IA do Akpedia citando a fonte" src="docs/6-akpedia/img/akpedia-chat.jpg" />
+  <br/>
+  <em>Busca semântica, visualizador do documento (servido pela rota de arquivo com suporte a <code>Range</code>) e chat que responde citando a fonte. Capturas do manual do usuário do projeto.</em>
+</p>
 
 <h2 align="center">Tecnologias</h2>
 
@@ -1315,7 +1337,7 @@ O Akpedia é uma solução automatizada para classificação de documentos técn
 
 
 <details>
-  <summary><h3>Trilha de Desenvolvimento</h3></summary>
+  <summary><strong>Trilha de Desenvolvimento</strong></summary>
 
 <details>
   <summary><strong>Tarefa: servir o arquivo do documento (Sprint 1)</strong></summary>
@@ -2222,7 +2244,7 @@ Testes: `BreachNoticeServiceTest` (13, incluindo o 422 sem confirmação da ANPD
 </details>
 
 <details>
-  <summary><h3>Trilha de ML</h3></summary>
+  <summary><strong>Trilha de ML</strong></summary>
 
 <details>
   <summary><strong>Decisão: modelo de embedding (Sprint 1)</strong></summary>
@@ -2731,5 +2753,3 @@ Testes: `test_chat_answer.py` (24), cobrindo citações, `found: false`, trechos
 ---
 
 <img  width="1500" height="500" alt="image" src="docs/6-akpedia/img/05.png" />
-
-
