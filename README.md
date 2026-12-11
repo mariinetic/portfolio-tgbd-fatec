@@ -1,7 +1,7 @@
-<img width="1006" height="328" alt="Screenshot 2026-12-10 084821" src="https://github.com/user-attachments/assets/2fce0458-be02-48b9-b7cb-aac99998bb2e" />
+<img width="1006" height="328" alt="Screenshot 2026-12-10 084821" src="docs/comum/img/01.png" />
 
 
-Atualmente curso graduação em **Banco de Dados** na **FATEC São José dos Campos**, com previsão de conclusão em 2026. Escolhi a FATEC em busca de uma formação sólida e orientada à prática, fortalecendo minha base para atuar na área de tecnologia.
+Estou concluindo a graduação em **Banco de Dados** na **FATEC São José dos Campos** em 2026, com o Trabalho de Graduação **apresentado e aprovado pela banca em 09/12/2026**. Escolhi a FATEC em busca de uma formação sólida e orientada à prática, que fortaleceu minha base para atuar na área de tecnologia.
 
 Sou **Software Developer** e **Early-Career AI Engineer** na **Ericsson**, onde atuo com Python, Java, inteligência artificial, machine learning, automação com IA e LLMs. Meu trabalho envolve o desenvolvimento de aplicações backend e de soluções inteligentes voltadas à otimização de processos e à geração de valor para o negócio.
 
@@ -80,26 +80,57 @@ Sou apaixonada por inteligência artificial, desenvolvimento de software e dados
 
 </div>
 
+</details>
+
 </div>
 
 ---
 
-![Brown Minimalist Welcome Message X_Twitter Header](https://github.com/user-attachments/assets/435c6d14-6acc-4bf8-93bf-7f380acca4db)
+![Brown Minimalist Welcome Message X_Twitter Header](docs/comum/img/02.png)
+
+# Portfólio de Projetos Integradores (API)
+
+## Visão geral
+
+| Semestre | Projeto | Parceiro | Time | Meu papel | Stack principal | Repositório |
+|---|---|---|---|---|---|---|
+| [1º · 2024](#sem1) | Calculadora Científica | FATEC SJC | DenariusData | Desenvolvedora | TypeScript | [API-1sem](https://github.com/DenariusData/API-1sem) |
+| [2º · 2024](#sem2) | PACER | FATEC SJC | DenariusData | Desenvolvedora | Java, JavaFX, MySQL | [API-2SEM](https://github.com/DenariusData/API-2SEM) |
+| [3º · 2025](#sem3) | TimeSync (Sistema de Ponto) | Altave | Vortek | PO e desenvolvedora full-stack | Java, Spring Boot, Angular, MySQL | [API3Sem](https://github.com/Vortek-API/API3Sem) |
+| [4º · 2025](#sem4) | CIMOB | Prefeitura de SJC | Vortek | PO e desenvolvedora full-stack | Vue.js, Spring Boot, Oracle, Redis | [Cimob-parent](https://github.com/Vortek-API/Cimob-parent) |
+| [5º · 2026](#sem5) | SCARS | SIATT | Steam Ducks | Desenvolvedora (Dev e DevOps) | Vue.js, Django, PostgreSQL, Grafana, K6 | [strategic-cost-analytics](https://github.com/Steam-Ducks/strategic-cost-analytics) |
+| [6º · 2026](#sem6) | Akpedia | Akaer | Steam Ducks | Responsável pelo ML, com apoio no backend | Python, FastAPI, Java, Spring Boot, pgvector | [akpedia](https://github.com/Steam-Ducks/akpedia) |
+
+## Como ler os níveis de competência
+
+Cada hard skill e cada soft skill traz um dos três níveis abaixo. O nível vale para o fim daquele semestre, então a mesma competência pode subir de um semestre para o outro.
+
+| Nível | Em hard skill | Em soft skill |
+|---|---|---|
+| **Uso com ajuda** | Uso a tecnologia com orientação de colegas, do professor ou de tutoriais passo a passo. | Pratico a competência quando outra pessoa conduz. |
+| **Uso com autonomia** | Resolvo sozinha os problemas do dia a dia com a tecnologia. | Pratico a competência por iniciativa própria, sem depender de outra pessoa. |
+| **Referência** | Defino o padrão que o time segue e oriento outras pessoas. | Conduzo outras pessoas naquela competência. |
 
 
 ---
-# Calculadora Científica (1º semestre)
+<a id="sem1"></a>
+
+## Calculadora Científica (1º semestre)
 
 ![Semestre](https://img.shields.io/badge/semestre-1%C2%BA%20%C2%B7%202024-FF69B4?logo=googledocs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Terminal](https://img.shields.io/badge/Terminal%20App-222222?logo=gnubash&logoColor=white)
 
-**Empresa Parceira:** FATEC São José dos Campos — requisitos apresentados pelo professor responsável pela disciplina de Organização de Computadores, que assumiu o papel de cliente final.
+**Empresa Parceira:** FATEC São José dos Campos — requisitos apresentados pelo professor responsável pela disciplina de Algoritmos, que assumiu o papel de cliente final.
+
+> **Papel:** desenvolvedora · **Time:** DenariusData (9 pessoas) · **Sprints:** 4 · **Repositório:** [DenariusData/API-1sem](https://github.com/DenariusData/API-1sem)  
+> **Escopo entregue:** função `eq2grau` (Bhaskara), raiz quadrada iterativa e apoio na estrutura do menu principal; também contribuí com fatorial, juros simples e compostos e conversões de base.  
+> **Fora do meu escopo:** operações básicas (soma, subtração, multiplicação e divisão) e concatenação de strings, feitas por outros integrantes.
 
 Aplicação de terminal com operações matemáticas, conversões numéricas e validação de entrada — desenvolvida ao longo do 1º semestre, evoluindo de VisualG até TypeScript.
 
 <p align="center">
-  <img width="306" height="176" alt="image" src="https://github.com/user-attachments/assets/8bee0ab4-8466-4994-9e29-1d895e00edcd" />
+  <img width="306" height="176" alt="image" src="docs/1-calculadora/img/01.png" />
   <br/><br/>
   <a href="https://github.com/DenariusData/API-1sem">
     <img src="https://img.shields.io/badge/Repositório-GitHub-FF69B4?logo=github&logoColor=white" alt="Repositório" />
@@ -109,15 +140,15 @@ Aplicação de terminal com operações matemáticas, conversões numéricas e v
 <details>
   <summary>Detalhes do projeto</summary>
 
-![Brown Minimalist Welcome Message X_Twitter Header](https://github.com/user-attachments/assets/f3d75862-9269-4cc3-8754-7818520bc0f6)
+![Brown Minimalist Welcome Message X_Twitter Header](docs/comum/img/03.png)
 
 Este projeto foi desenvolvido no primeiro semestre de 2024 em parceria com a FATEC.
 
 **Contexto:** Projeto acadêmico com foco na aplicação prática de conceitos iniciais de lógica de programação e algoritmos.
 
-**Problema:** Alunos da disciplina de Organização de Computadores tinham dificuldade em realizar operações matemáticas complexas e conversões entre diferentes bases numéricas (binário, octal, decimal, hexadecimal) sem uma ferramenta de apoio prática e unificada. Sem um sistema dedicado, esses cálculos eram feitos manualmente, o que aumentava a chance de erros e tornava o aprendizado menos eficiente.
+**Problema:** Alunos da disciplina de Algoritmos tinham dificuldade em realizar operações matemáticas complexas e conversões entre diferentes bases numéricas (binário, octal, decimal, hexadecimal) sem uma ferramenta de apoio prática e unificada. Sem um sistema dedicado, esses cálculos eram feitos manualmente, o que aumentava a chance de erros e tornava o aprendizado menos eficiente.
 
-**Solução:** Desenvolvida uma calculadora científica com interface textual capaz de executar múltiplas operações em uma única execução — operações básicas (soma, subtração, multiplicação e divisão), cálculo de fatorial, resolução de equações do segundo grau (Bhaskara) e conversões entre bases numéricas. Também foram implementados cálculos financeiros como juros simples e compostos.
+**Solução:** uma calculadora científica com interface textual capaz de executar múltiplas operações em uma única execução — operações básicas (soma, subtração, multiplicação e divisão), cálculo de fatorial, resolução de equações do segundo grau (Bhaskara) e conversões entre bases numéricas. Também foram implementados cálculos financeiros como juros simples e compostos.
 
 <h2 align="center">Tecnologias</h2>
 
@@ -133,7 +164,7 @@ Este projeto foi desenvolvido no primeiro semestre de 2024 em parceria com a FAT
   <img src="https://img.shields.io/badge/Visualg-Algoritmos-4CAF50?style=for-the-badge&logoColor=white" />
 </p>
 
-<img width="930" height="163" alt="image" src="https://github.com/user-attachments/assets/fe45a5b8-5aa1-4589-880c-0f9ab8c7d89d" />
+<img width="930" height="163" alt="image" src="docs/comum/img/04.png" />
 
 
 <details>
@@ -146,7 +177,7 @@ A função exibirMenu é responsável pela interface inicial de interação com 
 Para capturar a entrada do usuário, é utilizada a biblioteca readline-sync, especificamente o método questionInt, que assegura que o valor retornado seja um número inteiro, evitando inconsistências de tipo. Esse valor representa a escolha do usuário e é retornado pela função, sendo posteriormente utilizado para controlar o fluxo da aplicação.
 
 <p align="center">
-  <img width="361" height="360" alt="image" src="https://github.com/user-attachments/assets/0f79699d-e6cb-4888-92ee-48cc7218ec26" />
+  <img width="361" height="360" alt="image" src="docs/1-calculadora/img/02.png" />
 </p>
 
 ---
@@ -154,7 +185,7 @@ Para capturar a entrada do usuário, é utilizada a biblioteca readline-sync, es
 A função executarOperacao atua como um controlador de fluxo baseado na escolha do usuário. Através de uma estrutura switch, ela mapeia cada opção numérica para uma funcionalidade específica do sistema, como chamadas para módulos de operações básicas, cálculo de fatorial, resolução de equação do segundo grau (Bhaskara), conversões de base, concatenação de strings e cálculo de juros.
 
 <p align="center">
-  <img width="409" height="485" alt="image" src="https://github.com/user-attachments/assets/d79e02cf-ac44-40ec-bc1d-ed15c1ee4d64" />
+  <img width="409" height="485" alt="image" src="docs/1-calculadora/img/03.png" />
 </p>
 
 ---
@@ -162,13 +193,13 @@ A função executarOperacao atua como um controlador de fluxo baseado na escolha
 A função menuGeral é o núcleo da aplicação, responsável por manter o ciclo de execução do sistema. Ela utiliza um loop do...while, garantindo que o menu seja exibido ao menos uma vez e continue sendo apresentado até que o usuário escolha encerrar o programa.
 
 <p align="center">
- <img width="424" height="387" alt="image" src="https://github.com/user-attachments/assets/ee23bb3a-b4aa-4281-a5be-784852674de4" />
+ <img width="424" height="387" alt="image" src="docs/1-calculadora/img/04.png" />
 </p>
 
 </details>
 
 <details>
-  <summary>Função de cálculo de segundo grau (Bhaskára)</summary>
+  <summary>Função de cálculo de segundo grau (Bhaskara)</summary>
 
   <br>
   
@@ -177,12 +208,12 @@ A função eq2grau foi implementada por mim com o objetivo de centralizar toda a
 Um ponto importante foi a decisão de não utilizar Math.sqrt(), implementando manualmente o cálculo da raiz quadrada por meio de um loop do...while iterativo — reforçando a proposta pedagógica do projeto.
 
   <p align="center">
- <img width="851" height="562" alt="image" src="https://github.com/user-attachments/assets/7f221406-acc7-4e6a-b2c7-aa133036302f" />
+ <img width="851" height="562" alt="image" src="docs/1-calculadora/img/05.png" />
 </p>
 
 </details>
 
-<img width="933" height="153" alt="image" src="https://github.com/user-attachments/assets/051ad8aa-9248-4dee-804f-7dcf9d5fb227" />
+<img width="933" height="153" alt="image" src="docs/comum/img/05.png" />
 
 **Contribuições Pessoais:** Atuei como desenvolvedora e fui responsável pela implementação da função `eq2grau` (equação do segundo grau com Bhaskara), usando union types em TypeScript para tratamento seguro de resultados. Também implementei manualmente o cálculo de raiz quadrada via loop iterativo, sem uso de `Math.sqrt()`. Além disso, auxiliei na estruturação do menu principal com `readline-sync` e no controle de fluxo via loop `do...while`.
 
@@ -194,8 +225,8 @@ Um ponto importante foi a decisão de não utilizar Math.sqrt(), implementando m
 - **Lógica de Programação** — Uso com autonomia  
   Desenvolvimento de algoritmos desde a base no Visualg, com estruturas condicionais, loops e variáveis. Evolução para TypeScript mantendo a mesma lógica com melhor organização e controle de fluxo.
 
-- **TypeScript** — Uso com autonomia  
-  Aplicação de tipagem estática, union types, funções bem definidas e organização modular para garantir segurança e prevenção de erros em tempo de desenvolvimento.
+- **TypeScript** — Uso com ajuda  
+  Primeiro contato com a linguagem, aprendida durante o semestre com a documentação oficial. Aplicação de tipagem estática, union types, funções bem definidas e organização modular para garantir segurança e prevenção de erros em tempo de desenvolvimento.
 
 - **Estrutura de Código e Modularização** — Uso com autonomia  
   Separação clara entre responsabilidades, dividindo o sistema em funções específicas (cálculo, interface e controle), facilitando manutenção e reutilização do código.
@@ -206,8 +237,8 @@ Um ponto importante foi a decisão de não utilizar Math.sqrt(), implementando m
 - **Interação via Terminal (CLI)** — Uso com autonomia  
   Utilização da biblioteca `readline-sync` para entrada de dados, controle de fluxo com menus interativos e validação de entradas do usuário.
 
-- **Git e GitHub** — Uso com autonomia  
-  Versionamento do projeto, criação de commits organizados e colaboração em repositório compartilhado.
+- **Git e GitHub** — Uso com ajuda  
+  Primeiro uso estruturado de versionamento: criação de commits organizados e colaboração em repositório compartilhado.
 
 </details>
 
@@ -216,23 +247,25 @@ Um ponto importante foi a decisão de não utilizar Math.sqrt(), implementando m
 
 <br>
 
-- **Autonomia e Aprendizado Contínuo**  
+- **Autonomia e Aprendizado Contínuo** — Uso com autonomia  
   No início do semestre, o time utilizava VisualG para construir os algoritmos. Quando chegou o momento de migrar para TypeScript, eu não tinha experiência com a linguagem. Busquei a documentação oficial, estudei exemplos práticos e fui a primeira do grupo a propor a estrutura modular do código, dividindo responsabilidades entre as funções `exibirMenu`, `executarOperacao` e `menuGeral`. Essa iniciativa ajudou o restante do time a entender a organização do projeto mais rapidamente.
 
-- **Resolução de Problemas**  
+- **Resolução de Problemas** — Uso com autonomia  
   Durante o desenvolvimento da função Bhaskara, identificamos que o uso de `Math.sqrt()` conflitava com a proposta pedagógica do projeto, que exigia que os algoritmos fossem construídos manualmente. Implementei o cálculo da raiz quadrada via loop `do...while` iterativo, resolvendo o problema sem abrir mão da precisão do resultado.
 
-- **Organização**  
+- **Organização** — Uso com autonomia  
   Fui responsável por definir a estrutura de arquivos e a separação de responsabilidades no projeto, criando módulos independentes para cada funcionalidade. Isso facilitou a revisão de código pelo restante do time e reduziu conflitos de merge no repositório.
 
-- **Comunicação**  
-  Durante uma revisão de código em grupo, precisei explicar a escolha pelo union type `{...} | string` na função `eq2grau` para colegas que ainda não tinham familiaridade com TypeScript. Usei exemplos práticos para demonstrar por que o retorno tipado era mais seguro do que simplesmente lançar uma exception, o que ajudou o grupo a adotar o padrão no restante do projeto.
+- **Comunicação** — Uso com autonomia  
+  Durante uma revisão de código em grupo, precisei explicar a escolha pelo union type `{...} | string` na função `eq2grau` para colegas que ainda não tinham familiaridade com TypeScript. Usei exemplos práticos para demonstrar por que o retorno tipado era mais seguro do que simplesmente lançar uma exceção, o que ajudou o grupo a adotar o padrão no restante do projeto.
 
 </details>
 </details>
 
 ---
-# Pacer (2º semestre)
+<a id="sem2"></a>
+
+## PACER (2º semestre)
 ![Semestre](https://img.shields.io/badge/semestre-2%C2%BA%20%C2%B7%202024-FF69B4?logo=googledocs&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 ![JavaFX](https://img.shields.io/badge/JavaFX-007396?logo=openjdk&logoColor=white)
@@ -241,10 +274,14 @@ Um ponto importante foi a decisão de não utilizar Math.sqrt(), implementando m
 
 **Empresa Parceira:** FATEC São José dos Campos — requisitos apresentados pelo professor responsável, que assumiu o papel de cliente final.
 
+> **Papel:** desenvolvedora · **Time:** DenariusData (8 pessoas) · **Sprints:** 4 · **Repositório:** [DenariusData/API-2SEM](https://github.com/DenariusData/API-2SEM)  
+> **Escopo entregue:** tela de login e recuperação de senha, modelagem do banco MySQL, refatoração das telas em JavaFX e telas do aluno (avaliação dos colegas e calendário de sprints).  
+> **Fora do meu escopo:** camada de modelos e DAOs e telas do professor (relatórios, grupos e critérios), feitas por outros integrantes; papéis de Product Owner (Larissa Claro) e Scrum Master (Rafael Slivka).
+
 Aplicação desktop desenvolvida no 2º semestre com Java, uma solução para aprimorar o processo de avaliação de competências no PACER, dentro da metodologia de Aprendizagem por Projetos Integrados.
 
 <p align="center">
-  <img width="587" height="273" alt="image" src="https://github.com/user-attachments/assets/7299d01e-203e-49e0-a862-4f1b3dbfb99c" />
+  <img width="587" height="273" alt="image" src="docs/2-pacer/img/01.png" />
   <br/><br/>
   <a href="https://github.com/DenariusData/API-2SEM">
     <img src="https://img.shields.io/badge/Repositório-GitHub-FF69B4?logo=github&logoColor=white" alt="Repositório" />
@@ -254,11 +291,11 @@ Aplicação desktop desenvolvida no 2º semestre com Java, uma solução para ap
 <details>
   <summary>Detalhes do projeto</summary>
 
-![Brown Minimalist Welcome Message X_Twitter Header](https://github.com/user-attachments/assets/f3d75862-9269-4cc3-8754-7818520bc0f6)
+![Brown Minimalist Welcome Message X_Twitter Header](docs/comum/img/03.png)
 
 **Contexto:** Projeto acadêmico em parceria com a FATEC para apoiar o processo de avaliação de competências no PACER.
 
-**Problema:** O processo de avaliação entre membros de equipe era inteiramente manual — realizado em papel ou planilhas —, o que tornava os dados difíceis de organizar, comparar e analisar. Professores não tinham como visualizar rapidamente o desempenho individual de alunos ao longo das Sprints, e os próprios alunos não tinham acesso a um histórico estruturado das suas avaliações.
+**Problema:** O processo de avaliação entre membros de equipe era inteiramente manual — realizado em papel ou planilhas — e tornava os dados difíceis de organizar, comparar e analisar. Professores não tinham como visualizar rapidamente o desempenho individual de alunos ao longo das Sprints, e os próprios alunos não tinham acesso a um histórico estruturado das suas avaliações.
 
 **Solução:** Desenvolvimento de um sistema desktop em Java com JavaFX para avaliação entre membros de equipes ao final de cada Sprint, com armazenamento seguro em banco de dados MySQL e geração de relatórios com médias por aluno e por grupo. Entre as funcionalidades estão gerenciamento de grupos, personalização de critérios de avaliação, controle automático do calendário de Sprints e autenticação de usuários.
 
@@ -279,19 +316,19 @@ Aplicação desktop desenvolvida no 2º semestre com Java, uma solução para ap
   <img src="https://img.shields.io/badge/SceneBuilder-JavaFX-orange?style=for-the-badge&logo=java&logoColor=white" />
 </p>
 
-<img width="930" height="163" alt="image" src="https://github.com/user-attachments/assets/fe45a5b8-5aa1-4589-880c-0f9ab8c7d89d" />
+<img width="930" height="163" alt="image" src="docs/comum/img/04.png" />
 
 <details>
   <summary>Implementação da tela de login e redefinição de senha</summary>
 
-A tela de login foi desenvolvida como ponto de entrada da aplicação, responsável pela autenticação e controle de acesso. A interface foi construída com JavaFX e Scene Builder, separando a camada visual (FXML) da lógica de controle (Controller).
+Desenvolvi a tela de login como ponto de entrada da aplicação, responsável pela autenticação e pelo controle de acesso. Construí a interface com JavaFX e Scene Builder, separando a camada visual (FXML) da lógica de controle (Controller).
 
 O controller de recuperação de senha implementa validação em tempo real no campo txtRA: permite apenas valores numéricos (`\d*`), limita o RA a 13 dígitos e restaura o valor anterior em caso de entrada inválida. Ao acionar o envio, o sistema valida o campo, busca o aluno via `AlunoDAO`, realiza a navegação de tela com `sceneSwitcher` e limpa o campo após o processamento.
 
   <p align="center">
- <img width="1052" height="624" alt="image" src="https://github.com/user-attachments/assets/2b0aba40-1b62-4aad-831d-c331199fc64c" />
+ <img width="1052" height="624" alt="image" src="docs/2-pacer/img/02.png" />
  <br>
- <img width="523" height="362" alt="image" src="https://github.com/user-attachments/assets/6d64a086-6c70-416b-879a-36e96d9bc8ef" />
+ <img width="523" height="362" alt="image" src="docs/2-pacer/img/03.png" />
 </p>
 
 </details>
@@ -301,8 +338,10 @@ O controller de recuperação de senha implementa validação em tempo real no c
 
 O banco de dados foi modelado seguindo o modelo relacional, com entidades para aluno (RA, nome, email, senha), grupo, professor, avaliação, critérios e sprint, com relacionamentos bem definidos para garantir integridade dos dados e consultas eficientes por aluno, sprint ou critério.
 
+O diagrama entidade-relacionamento que elaborei mostra a avaliação ligada duas vezes ao aluno, como quem avalia (Realiza) e quem é avaliado (Recebe), além das relações com critérios e sprints:
+
 <p align="center">
-<img width="619" height="327" alt="image" src="https://github.com/user-attachments/assets/22bf4cea-1dd5-4657-b9a5-75f03e53f7aa" />
+<img width="860" alt="Diagrama entidade-relacionamento do PACER" src="docs/2-pacer/img/modelo-bd-pacer.jpg" />
 </p>
   
 </details>
@@ -313,24 +352,24 @@ O banco de dados foi modelado seguindo o modelo relacional, com entidades para a
 Todas as telas da aplicação foram refeitas em JavaFX, com foco na experiência do usuário.
 
 <p align="center">
-  <img width="632" src="https://github.com/user-attachments/assets/1328c01c-6623-486a-92d0-596bef6a6514" alt="Tela Inicial">
+  <img width="632" src="docs/2-pacer/img/05.png" alt="Tela Inicial">
 </p>
 
 <p align="center">
-  <img width="751" src="https://github.com/user-attachments/assets/e7a34199-505b-4514-a8a5-c460a0c0ea64" alt="Avaliação">
+  <img width="751" src="docs/2-pacer/img/06.png" alt="Avaliação">
 </p>
 
 <p align="center">
-  <img width="650" src="https://github.com/user-attachments/assets/95fb6bd2-049e-47df-96b5-77649d6c1d62" alt="Admin">
+  <img width="650" src="docs/2-pacer/img/07.png" alt="Admin">
 </p>
 
 <p align="center">
-  <img width="586" src="https://github.com/user-attachments/assets/2cf87342-67c4-42d7-b0b2-f997735fc5ac" alt="Critérios">
+  <img width="586" src="docs/2-pacer/img/08.png" alt="Critérios">
 </p>
 
 </details>
 
-<img width="933" height="153" alt="image" src="https://github.com/user-attachments/assets/051ad8aa-9248-4dee-804f-7dcf9d5fb227" />
+<img width="933" height="153" alt="image" src="docs/comum/img/05.png" />
 
 **Contribuições Pessoais:** Atuei como desenvolvedora e fui responsável pela tela de login e pelo controller de recuperação de senha, implementando validação de RA em tempo real com regex (`\d*`), limitação de 13 dígitos, navegação entre telas com `sceneSwitcher` e integração com `AlunoDAO`. Também realizei a modelagem do banco de dados relacional no MySQL, definindo as entidades, relacionamentos e garantindo integridade referencial. Por fim, participei da refatoração de todas as telas no JavaFX com Scene Builder.
 
@@ -357,8 +396,8 @@ Todas as telas da aplicação foram refeitas em JavaFX, com foco na experiência
 - **Validação de Dados** — Uso com autonomia  
   Tratamento de entradas do usuário com regex, prevenção de erros e feedback visual em tempo real.
 
-- **Arquitetura MVC** — Uso com ajuda  
-  Separação entre interface, controle e lógica da aplicação, facilitando manutenção e evolução do sistema.
+- **Arquitetura MVC** — Uso com autonomia  
+  Separei a camada visual (FXML) dos controllers em todas as telas que fiz e padronizei a nomenclatura `NomeTela.fxml` + `NomeTelaController.java` para o time, facilitando a manutenção e a evolução do sistema.
 
 </details>
 
@@ -367,38 +406,44 @@ Todas as telas da aplicação foram refeitas em JavaFX, com foco na experiência
 
 <br>
 
-- **Pensamento Analítico**  
+- **Pensamento Analítico** — Uso com autonomia  
   Durante a modelagem do banco de dados, identificamos um problema de design: a entidade de avaliação estava sendo modelada sem considerar que um aluno poderia avaliar múltiplos colegas em diferentes Sprints. Analisei os requisitos com calma, redesenhei os relacionamentos adicionando a chave composta correta e apresentei a solução ao time em uma reunião de revisão, evitando retrabalho mais tarde.
 
-- **Resolução de Problemas**  
-  Ao implementar o campo de RA na tela de recuperação de senha, descobri que o JavaFX não bloqueava nativamente a entrada de caracteres não-numéricos em campos de texto. Implementei um listener com regex (`\d*`) que validava cada keystroke, restaurava o valor anterior em caso de entrada inválida e limitava o campo a 13 dígitos — sem precisar de nenhuma biblioteca externa.
+- **Resolução de Problemas** — Uso com autonomia  
+  Ao implementar o campo de RA na tela de recuperação de senha, descobri que o JavaFX não bloqueava nativamente a entrada de caracteres não numéricos em campos de texto. Implementei um listener com regex (`\d*`) que validava cada tecla digitada, restaurava o valor anterior em caso de entrada inválida e limitava o campo a 13 dígitos — sem precisar de nenhuma biblioteca externa.
 
-- **Trabalho em Equipe**  
+- **Trabalho em Equipe** — Uso com autonomia  
   Como a refatoração das telas foi feita em paralelo com o desenvolvimento do backend, coordenei com o time os contratos de navegação (quais controllers cada tela precisava receber), evitando que o frontend e o backend ficassem desalinhados ao integrar as funcionalidades.
 
-- **Organização**  
-  Padronizei a nomenclatura dos arquivos FXML e dos controllers seguindo um padrão consistente (`NomeTela.fxml` + `NomeTelaController.java`), o que reduziu a confusão no repositório e facilitou o onboarding de membros que chegaram mais tarde ao projeto.
+- **Organização** — Uso com autonomia  
+  Padronizei a nomenclatura dos arquivos FXML e dos controllers seguindo um padrão consistente (`NomeTela.fxml` + `NomeTelaController.java`), o que reduziu a confusão no repositório e facilitou a entrada de membros que chegaram mais tarde ao projeto.
 
 </details>
 
 </details>
 
 ---
-# Timesync (3º semestre)
+<a id="sem3"></a>
+
+## TimeSync — Sistema de Ponto (3º semestre)
 ![Semestre](https://img.shields.io/badge/semestre-3%C2%BA%20%C2%B7%202025-FF69B4?logo=googledocs&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 
 **Empresa Parceira:** Altave — empresa de tecnologia com foco em monitoramento e segurança.
 
-O Timesync é uma aplicação web projetada para gerenciar o controle de ponto de funcionários em empresas terceirizadas. A plataforma oferece solução eficiente para o registro e acompanhamento das horas trabalhadas, otimizando a administração de equipes e assegurando maior precisão nos dados.
+> **Papel:** Product Owner e desenvolvedora full-stack · **Time:** Vortek (9 pessoas) · **Sprints:** 4 · **Repositório:** [Vortek-API/API3Sem](https://github.com/Vortek-API/API3Sem)  
+> **Escopo entregue:** gestão do backlog no Jira, telas de empresas, colaboradores, pontos e histórico de pontos (Angular), endpoint de retorno detalhado dos pontos (Spring), modelagem inicial do banco MySQL e repositório de documentação.  
+> **Fora do meu escopo:** tela de dashboards e a maior parte dos endpoints do backend (empresas, colaboradores, registros de ponto, login e recuperação de senha), feitos por outros integrantes.
+
+O TimeSync (Sistema de Ponto) é uma aplicação web projetada para gerenciar o controle de ponto de funcionários em empresas terceirizadas. A plataforma oferece uma solução eficiente para o registro e o acompanhamento das horas trabalhadas, otimizando a administração de equipes e assegurando maior precisão nos dados.
 
 <p align="center">
-  <img width="661" height="283" alt="image" src="https://github.com/user-attachments/assets/3d60faf7-0a9a-405f-be83-2be786cd0fa5" />
+  <img width="661" height="283" alt="image" src="docs/3-timesync/img/01.png" />
   <br/><br/>
-  <a href="https://github.com/Vortek-API/API-3SEM">
+  <a href="https://github.com/Vortek-API/API3Sem">
     <img src="https://img.shields.io/badge/Repositório-GitHub-FF69B4?logo=github&logoColor=white" alt="Repositório" />
   </a>
 </p>
@@ -407,7 +452,7 @@ O Timesync é uma aplicação web projetada para gerenciar o controle de ponto d
 <details>
 <summary>Detalhes do projeto</summary>
 
-![Brown Minimalist Welcome Message X_Twitter Header](https://github.com/user-attachments/assets/f3d75862-9269-4cc3-8754-7818520bc0f6)
+![Brown Minimalist Welcome Message X_Twitter Header](docs/comum/img/03.png)
 
 **Contexto:** Desenvolvimento de uma solução digital para substituir processos manuais de controle de jornada de trabalho em empresas terceirizadas, especialmente em áreas de manutenção.
 
@@ -428,42 +473,42 @@ O Timesync é uma aplicação web projetada para gerenciar o controle de ponto d
   <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
 </p>
 
-<img width="930" height="163" alt="image" src="https://github.com/user-attachments/assets/fe45a5b8-5aa1-4589-880c-0f9ab8c7d89d" />
+<img width="930" height="163" alt="image" src="docs/comum/img/04.png" />
 
 <details>
 <summary>Tela de colaboradores e Tela de espelho de ponto</summary>
 
-No frontend, atuei no desenvolvimento completo utilizando Angular e TypeScript. Desenvolvi interfaces responsivas e dinâmicas com componentes reutilizáveis para formulários, tabelas filtráveis, paginação, dashboards interativos e relatórios exportáveis.
+No frontend, desenvolvi com Angular e TypeScript as telas de empresas e de colaboradores (cadastro, edição, exclusão e filtro por empresa), a tela de pontos com filtros e a tela de histórico de pontos, com componentes reutilizáveis para formulários, tabelas filtráveis e paginação.
 
-<img width="956" height="447" alt="image" src="https://github.com/user-attachments/assets/0e288b52-fde5-4f1e-99b4-1d22e763beac" />
+<img width="956" height="447" alt="image" src="docs/3-timesync/img/02.png" />
 
-Utilizei Angular Services para integração com APIs RESTful, interceptors para autenticação JWT, Reactive Forms para manipulação de dados e RxJS Observables para fluxos assíncronos.
+Utilizei Angular Services para integração com APIs RESTful, Reactive Forms para manipulação de dados e RxJS Observables para fluxos assíncronos.
 
-<img width="944" height="438" alt="image" src="https://github.com/user-attachments/assets/b51e9fb3-5f38-40cd-b71d-d9c4357e1a94" />
+<img width="944" height="438" alt="image" src="docs/3-timesync/img/03.png" />
 
-<img width="988" height="655" alt="image" src="https://github.com/user-attachments/assets/202fb2de-7b01-4193-b8bc-b441f343ca77" />
+<img width="988" height="655" alt="image" src="docs/3-timesync/img/04.png" />
 
-<img width="946" height="459" alt="image" src="https://github.com/user-attachments/assets/2fc82812-1d6e-42ed-98ce-59927922191d" />
+<img width="946" height="459" alt="image" src="docs/3-timesync/img/05.png" />
 
 </details>
 
 <details>
 <summary>Modelagem inicial do banco</summary>
 
-<img width="1046" height="582" alt="image" src="https://github.com/user-attachments/assets/4c17c311-24e8-48f1-b37f-762f835620d2" />
+<img width="1046" height="582" alt="image" src="docs/3-timesync/img/06.png" />
 
-Fui responsável pela arquitetura e modelagem do banco de dados relacional com MySQL. Criei um modelo normalizado com tabelas para empresas, profissionais, registros de ponto e controle de horas, com integridade referencial e relacionamentos 1:N e N:N. Implementei consultas SQL otimizadas com joins complexos, agrupamentos, stored procedures e índices compostos para garantir performance nas consultas de filtragem e análise.
+Fui responsável pela arquitetura e modelagem do banco de dados relacional com MySQL. Criei um modelo normalizado com tabelas para empresas, profissionais, registros de ponto e controle de horas, com integridade referencial e relacionamentos 1:N e N:N. Estruturei as tabelas para as consultas de filtragem e análise por colaborador, empresa e período.
 
 </details>
  
 <details>
 <summary>Java e Spring Framework no Backend (Tela de espelho de ponto)</summary>
 
-<img width="1856" height="938" alt="image" src="https://github.com/user-attachments/assets/3e72d381-3f85-429e-a199-c5cd945021a1" />
+<img width="1856" height="938" alt="image" src="docs/3-timesync/img/07.png" />
 
-No backend, utilizei Java e Spring Framework para desenvolver APIs RESTful com arquitetura em camadas (Controller, Service, Repository), Bean Validation, tratamento global de exceções com `@ControllerAdvice`, Spring Security com JWT e filtros dinâmicos via query string.
+No backend, utilizei Java e Spring Framework para desenvolver APIs RESTful com arquitetura em camadas (Controller, Service, Repository), Bean Validation, tratamento global de exceções com `@ControllerAdvice` e filtros dinâmicos via query string.
 
-<img width="1845" height="955" alt="image" src="https://github.com/user-attachments/assets/b78452f0-001e-436c-b610-4a175690bc32" />
+<img width="1845" height="955" alt="image" src="docs/3-timesync/img/08.png" />
 
 </details>
 
@@ -472,28 +517,28 @@ No backend, utilizei Java e Spring Framework para desenvolver APIs RESTful com a
   
 Assumi a função de Product Owner, atuando na gestão do backlog, definição de prioridades e mediação entre o time técnico e as partes interessadas. Elaborei user stories detalhadas com critérios de aceitação claros, utilizando Jira para organização e acompanhamento de métricas de produtividade.
 
-[Manual do usuário.pdf](https://github.com/user-attachments/files/23004449/Manual.do.usuario.pdf)
+**Evidência do papel de PO:** o [backlog do produto, as user stories e os planos de tarefas de cada sprint](https://github.com/Vortek-API/API3Sem#o-produto) estão no README do projeto; as tarefas foram rastreadas no Jira (as chaves `VTK-` aparecem nos commits); e o [repositório de documentação](https://github.com/Vortek-API/docs), com a apresentação final, o manual do usuário e o guia de instalação, foi mantido principalmente por mim.
 
-[Manual do usuário (1).pdf](https://github.com/user-attachments/files/23004447/Manual.do.usuario.1.pdf)
+[Manual do usuário (PDF)](docs/3-timesync/manual-do-usuario.pdf)
 
-<img width="1046" height="571" alt="image" src="https://github.com/user-attachments/assets/2188cda4-7ebf-44bd-837c-f210bff741a7" />
+<img width="1046" height="571" alt="image" src="docs/3-timesync/img/09.png" />
 
 </details>
 
 <details>
 <summary>Definição de todo o protótipo da aplicação</summary>
 
-<img width="1187" height="861" alt="image" src="https://github.com/user-attachments/assets/af5d524f-9f03-41b0-b5cb-59a2019fc6c9" />
+<img width="1187" height="861" alt="image" src="docs/3-timesync/img/10.png" />
 
-<img width="1187" height="861" alt="image" src="https://github.com/user-attachments/assets/1c8a67f2-55c5-47cb-aacb-4b9843de25da" />
+<img width="1187" height="861" alt="image" src="docs/3-timesync/img/11.png" />
 
-<img width="1236" height="909" alt="image" src="https://github.com/user-attachments/assets/e42fbe1b-431a-4d68-af06-2be3203ef195" />
+<img width="1236" height="909" alt="image" src="docs/3-timesync/img/12.png" />
 
 </details>
 
-<img width="933" height="153" alt="image" src="https://github.com/user-attachments/assets/051ad8aa-9248-4dee-804f-7dcf9d5fb227" />
+<img width="933" height="153" alt="image" src="docs/comum/img/05.png" />
 
-**Contribuições Pessoais:** Atuei como Product Owner e desenvolvedora full-stack. No frontend (Angular/TypeScript), desenvolvi as telas de colaboradores, espelho de ponto, filtros dinâmicos e dashboard com exportação de relatórios. No backend (Java/Spring), implementei endpoints para espelho de ponto (VTK-67), filtros por empresa e colaborador (VTK-28/30) e integrei Spring Security com JWT. Também fui responsável pela modelagem inicial do banco MySQL com stored procedures e índices compostos.
+**Contribuições Pessoais:** Atuei como Product Owner e desenvolvedora full-stack. No frontend (Angular/TypeScript), desenvolvi as telas de empresas e de colaboradores com filtro por empresa (VTK-27 a VTK-30), a tela de pontos com filtros (VTK-64 e VTK-67) e a tela de histórico de pontos (VTK-112). No backend (Java/Spring), implementei o endpoint de retorno detalhado dos pontos (VTK-67) e os ajustes que viabilizaram o cadastro de empresas e colaboradores. Também fui responsável pela modelagem inicial do banco MySQL e mantive o repositório de documentação do projeto.
 
 <details>
 <summary><strong>Hard Skills</strong></summary>
@@ -504,16 +549,16 @@ Assumi a função de Product Owner, atuando na gestão do backlog, definição d
   Desenvolvimento de APIs RESTful com Spring Boot, camadas definidas (Controller, Service, Repository), validação com Bean Validation e tratamento global de exceções.
 
 - **Angular** — Uso com autonomia  
-  Desenvolvimento de interfaces dinâmicas com componentes reutilizáveis, Reactive Forms, filtros avançados, paginação, dashboards e relatórios exportáveis.
+  Desenvolvimento de interfaces dinâmicas com componentes reutilizáveis, Reactive Forms, filtros e paginação.
 
 - **TypeScript** — Uso com autonomia  
   Estruturação do frontend com tipagem segura, interfaces, serviços reutilizáveis para HTTP e manipulação de datas.
 
 - **MySQL** — Uso com autonomia  
-  Modelagem de tabelas, consultas com joins complexos, stored procedures, índices compostos e preparação de dados para exportação em PDF e Excel.
+  Modelagem inicial das tabelas de empresas, profissionais, registros de ponto e controle de horas, com integridade referencial e relacionamentos 1:N e N:N.
 
 - **Spring Framework** — Uso com autonomia  
-  Arquitetura em camadas, autenticação JWT com Spring Security, validação de dados, tratamento de exceções e integração com frontend Angular.
+  Arquitetura em camadas, validação de dados, tratamento de exceções e integração com o frontend Angular.
 
 </details>
 
@@ -522,17 +567,15 @@ Assumi a função de Product Owner, atuando na gestão do backlog, definição d
 
 <br>
 
-- **Liderança**  
-  Atuei como Product Owner no Timesync, coordenando um time de 6 pessoas com perfis técnicos distintos. Em um momento da Sprint 2, dois membros discordavam sobre a prioridade entre a funcionalidade de exportação de relatórios e o filtro por período. Organizei uma reunião rápida, apresentei os dados de valor de negócio de cada feature segundo os critérios da Altave e facilitei a decisão — o filtro por período entrou primeiro por ter maior impacto na usabilidade imediata do cliente.
+- **Liderança** — Referência  
+  Atuei como Product Owner no TimeSync, coordenando um time de 9 pessoas com perfis técnicos distintos. Em um momento da Sprint 2, dois membros discordavam sobre a prioridade entre a funcionalidade de exportação de relatórios e o filtro por período. Organizei uma reunião rápida, apresentei o valor de negócio de cada funcionalidade segundo os critérios da Altave e facilitei a decisão — o filtro por período entrou primeiro por ter maior impacto na usabilidade imediata do cliente.
 
-- **Comunicação**  
+- **Comunicação** — Referência  
   Como PO, fui responsável por traduzir os requisitos da Altave para user stories técnicas no Jira. Em um dos alinhamentos com o cliente, percebemos que o termo "espelho de ponto" tinha significados diferentes para a empresa e para o time de desenvolvimento. Documentei claramente a definição acordada com o cliente e atualizei todas as user stories afetadas, evitando retrabalho nas sprints seguintes.
 
-- **Organização**  
+- **Organização** — Referência  
   Gerenciei o backlog completo do projeto, mantendo épicos, histórias e subtarefas organizados no Jira com estimativas, critérios de aceitação e links para os wireframes correspondentes. Isso permitiu que qualquer membro do time consultasse o backlog e entendesse o contexto de cada tarefa sem precisar me perguntar.
 
-- **Resolução de Problemas**  
-  Na Sprint 3, identificamos que as stored procedures do MySQL estavam causando lentidão nas consultas de espelho de ponto para funcionários com mais de 6 meses de histórico. Analisei o plano de execução das queries, adicionei índices compostos nas colunas de filtro mais usadas e reduzimos o tempo médio de resposta de ~4s para ~400ms, dentro da mesma sprint.
 
 </details>
 
@@ -540,7 +583,9 @@ Assumi a função de Product Owner, atuando na gestão do backlog, definição d
 </details>
 
 ---
-# CIMOB (4º semestre)
+<a id="sem4"></a>
+
+## CIMOB (4º semestre)
 ![Semestre](https://img.shields.io/badge/semestre-4%C2%BA%20%C2%B7%202025-FF69B4?logo=googledocs&logoColor=white)
 ![Vue](https://img.shields.io/badge/Vue-4FC08D?logo=vue.js&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?logo=oracle&logoColor=white)
@@ -551,10 +596,15 @@ Assumi a função de Product Owner, atuando na gestão do backlog, definição d
 
 **Empresa Parceira:** Prefeitura de São José dos Campos — projeto voltado ao monitoramento de mobilidade urbana com dados de radares de trânsito.
 
+> **Papel:** Product Owner e desenvolvedora full-stack · **Time:** Vortek (8 pessoas) · **Sprints:** 3, precedidas de uma semana de planning · **Repositório:** [Vortek-API/Cimob-parent](https://github.com/Vortek-API/Cimob-parent)  
+> **Escopo entregue:** gestão do backlog (16 histórias em três sprints, com capacidade estimada de 38, 27 e 34 story points); prototipação das telas no Figma; telas de login, recuperação de senha, indicadores, logs, administrador e criação de eventos (Vue.js); autenticação com JWT e Spring Security e formatação das mensagens de alerta do Telegram (Spring Boot); documentação do projeto.  
+> **Fora do meu escopo:** integração do dashboard com o backend, mapa de regiões, indicadores por radar e eventos no mapa (frontend), o bot e o serviço de envio do Telegram e a maior parte do backend, feitos por outros integrantes.  
+> **Observação de segurança:** o arquivo `cimob/src/main/resources/application.example.properties` do repositório do backend traz valores de exemplo para a senha do banco e para o segredo JWT. O correto é deixar essas chaves sem valor e lê-las de variáveis de ambiente. Como não tenho mais acesso de escrita aos repositórios da Vortek, não consegui fazer essa correção.
+
 O CIMOB (Controle Inteligente de Mobilidade) é uma plataforma web para análise e visualização de dados de radares de trânsito de São José dos Campos em tempo real, com dashboards interativos, mapas georreferenciados e alertas automáticos.
 
 <p align="center">
-<img width="756" height="315" alt="image" src="https://github.com/user-attachments/assets/5613a0d4-77f8-4d9b-b74c-03ebde2b8a55" />
+<img width="756" height="315" alt="image" src="docs/4-cimob/img/01.png" />
   <br/><br/>
   <a href="https://github.com/Vortek-API/Cimob-parent">
     <img src="https://img.shields.io/badge/Repositório-GitHub-FF69B4?logo=github&logoColor=white" alt="Repositório" />
@@ -564,7 +614,7 @@ O CIMOB (Controle Inteligente de Mobilidade) é uma plataforma web para análise
 <details>
   <summary>Detalhes do projeto</summary>
 
-![Brown Minimalist Welcome Message X_Twitter Header](https://github.com/user-attachments/assets/f3d75862-9269-4cc3-8754-7818520bc0f6)
+![Brown Minimalist Welcome Message X_Twitter Header](docs/comum/img/03.png)
 
 **Contexto:** Criação de uma solução para monitoramento de dados de tráfego urbano em tempo real, com apoio à gestão e tomada de decisão pela Prefeitura.
 
@@ -588,14 +638,14 @@ O CIMOB (Controle Inteligente de Mobilidade) é uma plataforma web para análise
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
 </p>
 
-<img width="930" height="163" alt="image" src="https://github.com/user-attachments/assets/fe45a5b8-5aa1-4589-880c-0f9ab8c7d89d" />
+<img width="930" height="163" alt="image" src="docs/comum/img/04.png" />
 
 <details>
 <summary>Planejamento do projeto e protótipos de telas</summary>
 
-Fui responsável por toda a camada de frontend do CIMOB, desde a prototipação no Figma até a entrega final em produção. Antes de iniciar o desenvolvimento, criei os wireframes e o design inicial de cada interface no Figma. O protótipo completo está disponível [aqui](https://www.figma.com/design/ODP0OoiQv6W4ddHt4jUGQn/CIMOB---API-4%C2%B0-Semestre?m=auto&t=F8g6PwKNA3BmtShf-6).
+Antes de iniciar o desenvolvimento, criei os wireframes e o design inicial de cada interface no Figma, e depois desenvolvi parte das telas em Vue.js. O protótipo completo está disponível [aqui](https://www.figma.com/design/ODP0OoiQv6W4ddHt4jUGQn/CIMOB---API-4%C2%B0-Semestre?m=auto&t=F8g6PwKNA3BmtShf-6).
 
-A aplicação foi construída com Vue.js e TypeScript usando o Composition API, com estrutura modular por domínio. O consumo de APIs foi feito com Axios com interceptors JWT, gerenciamento de estado com Pinia e fluxos assíncronos via Composables.
+A aplicação foi construída com Vue.js e TypeScript usando a Composition API, com estrutura modular por domínio. O consumo de APIs foi feito com Axios com interceptors JWT, gerenciamento de estado com Pinia e fluxos assíncronos via Composables.
 
 </details>
 
@@ -604,16 +654,16 @@ A aplicação foi construída com Vue.js e TypeScript usando o Composition API, 
 
 Fui responsável pela produção de toda a documentação do projeto em um repositório dedicado: manual do usuário, guia de instalação, apresentações das sprints e vídeos de evolução do sistema.
 
-<img width="497" height="389" alt="image" src="https://github.com/user-attachments/assets/9eac7e81-e287-4974-abfd-415430bc822b" />
+<img width="497" height="389" alt="image" src="docs/4-cimob/img/02.png" />
 
-<img width="502" height="484" alt="image" src="https://github.com/user-attachments/assets/3b720f13-5725-4745-99f3-c2121ea5f42f" />
+<img width="502" height="484" alt="image" src="docs/4-cimob/img/03.png" />
 
 </details>
 
 <details>
 <summary>Product Owner: Definição de Prioridades, Organização do Backlog e Alinhamento com a Empresa</summary>
   
-Assumi novamente a função de Product Owner, com gestão do backlog, elaboração de user stories detalhadas e alinhamento com o cliente. Exemplos de entregáveis:
+Assumi novamente a função de Product Owner, com gestão do backlog, elaboração de user stories detalhadas e alinhamento com o cliente. O [backlog](https://github.com/Vortek-API/Cimob-parent#o-produto) teve 16 histórias distribuídas em três sprints, com capacidade estimada de 38, 27 e 34 story points e DoR e DoD definidos para cada história. As apresentações que conduzi em cada sprint registram esse trabalho:
 - [Sprint 1](https://github.com/Vortek-API/cimob-docs/blob/main/CIMOB%20-%20V1.pptx)
 - [Sprint 2](https://github.com/Vortek-API/cimob-docs/blob/main/CIMOB%20-%20V2.pptx)
 - [Sprint 3](https://github.com/Vortek-API/cimob-docs/blob/main/CIMOB%20-%20V3.pptx)
@@ -621,73 +671,77 @@ Assumi novamente a função de Product Owner, com gestão do backlog, elaboraç�
 </details>
 
 <details>
-<summary>Feitura de todas as telas do frontend</summary>
+<summary>Telas do frontend</summary>
+
+As telas abaixo seguem o protótipo que fiz no Figma. No código, desenvolvi login e cadastro, recuperação de senha, a tela de indicadores, logs e administrador e a criação de eventos; o mapa e a integração do dashboard com o backend foram feitos por outros integrantes.
 
 🔐 **Login e Cadastro** — autenticação por e-mail e senha, toggle de visibilidade, login automático após cadastro.
 
 <div align="center">
-<img width="750" height="336" alt="login" src="https://github.com/user-attachments/assets/93ec962f-0784-4263-89b1-0265dd5df6ce" />
-<img width="868" height="602" alt="cadastro" src="https://github.com/user-attachments/assets/a710ed9a-9c95-400c-9b61-0b5161148880" />
+<img width="750" height="336" alt="login" src="docs/4-cimob/img/04.png" />
+<img width="868" height="602" alt="cadastro" src="docs/4-cimob/img/05.png" />
 </div>
 
 🏠 **Tela Principal** — sidebar de navegação, dashboard de indicadores filtráveis por região, índices críticos e timestamp de atualização.
 
 <div align="center">
-<img width="759" height="331" alt="tela principal" src="https://github.com/user-attachments/assets/2a532700-a087-4217-b2ee-5f9a92afe9b2" />
+<img width="759" height="331" alt="tela principal" src="docs/4-cimob/img/06.png" />
 </div>
 
 🗺️ **Mapas** — visualização interativa com radares e pontos de ônibus, filtros de camadas e contagem total de pontos.
 
 <div align="center">
-<img width="700" height="371" alt="mapas" src="https://github.com/user-attachments/assets/06cd01ea-82ac-4bbe-b4fa-6365c96c5e21" />
+<img width="700" height="371" alt="mapas" src="docs/4-cimob/img/07.png" />
 </div>
 
 🛡️ **Administrador** — Logs (filtráveis por usuário, indicador, tipo e data), Acessos (gerenciamento de usuários e permissões) e Eventos Externos (georreferenciados no mapa).
 
 <div align="center">
-<img width="750" height="339" alt="logs" src="https://github.com/user-attachments/assets/1f78592f-cd39-4b35-b773-82f3111f1ef2" />
-<img width="754" height="330" alt="acessos" src="https://github.com/user-attachments/assets/c1908add-08e2-48a4-b25c-5017a2010f93" />
+<img width="750" height="339" alt="logs" src="docs/4-cimob/img/08.png" />
+<img width="754" height="330" alt="acessos" src="docs/4-cimob/img/09.png" />
 </div>
 
 ✉️ **Telegram e Recuperação de Senha** — integração com grupo de alertas e fluxo de redefinição de senha por e-mail.
 
 <div align="center">
-<img width="582" height="548" alt="telegram e recuperação de senha" src="https://github.com/user-attachments/assets/31e592d4-fe30-465e-8ed6-eea4ab49b516" />
+<img width="582" height="548" alt="telegram e recuperação de senha" src="docs/4-cimob/img/10.png" />
 </div>
 </details>
 
 <details>
-<summary>Implementação do monitoramento dos logs no Telegram</summary>
+<summary>Formatação dos alertas no Telegram</summary>
 
-Implementei a integração entre o backend Spring Boot e a API do Telegram via `RestTemplate`, com token e chat ID carregados de variáveis de ambiente. O serviço dispara alertas automáticos a cada 5 minutos para todos os indicadores de todas as regiões, com mensagens formatadas em Markdown com nível de severidade (Normal, Atenção, Crítico), emoji, barra de progresso visual, região, horário e recomendação de ação.
+O bot e o serviço de envio para o Telegram foram criados por outro integrante (VTK-119). Minha parte foi a formatação das mensagens no agendador de alertas (`IndicadorScheduler`), que dispara a cada 5 minutos para todos os indicadores de todas as regiões: cada mensagem, em Markdown, traz o nível de severidade (Normal, Atenção, Crítico), emoji, barra de progresso visual, região, horário e recomendação de ação.
+
+As duas primeiras imagens mostram, para contexto, o serviço e o controller de envio criados por outro integrante; neles, minha alteração foi habilitar o `parse_mode` Markdown, que faz a formatação aparecer no Telegram. A terceira mostra a formatação que implementei no agendador.
 
 <div align="center">
-<img width="865" height="497" alt="image" src="https://github.com/user-attachments/assets/392f1037-5462-4f40-8456-03585f7f5b77" />
-<img width="629" height="433" alt="image" src="https://github.com/user-attachments/assets/e928de5f-6e91-43e0-bb22-ecb1e4062d60" />
-<img width="950" height="612" alt="image" src="https://github.com/user-attachments/assets/4d38f849-0683-4e08-9fc7-653a76b4934a" />
+<img width="865" height="497" alt="image" src="docs/4-cimob/img/11.png" />
+<img width="629" height="433" alt="image" src="docs/4-cimob/img/12.png" />
+<img width="950" height="612" alt="image" src="docs/4-cimob/img/13.png" />
 </div>
 
 </details>
 
-<img width="933" height="153" alt="image" src="https://github.com/user-attachments/assets/051ad8aa-9248-4dee-804f-7dcf9d5fb227" />
+<img width="933" height="153" alt="image" src="docs/comum/img/05.png" />
 
-**Contribuições Pessoais:** Atuei como Product Owner e desenvolvedora full-stack. No frontend, fui responsável por 100% das telas do Vue.js — do protótipo no Figma à entrega em produção — incluindo dashboard de indicadores, mapa interativo, painel administrativo, logs e integração com Telegram na interface. No backend (Spring Boot), implementei o serviço de alertas automáticos para o Telegram com agendamento a cada 5 minutos. Também centralizei toda a documentação do projeto no repositório dedicado.
+**Contribuições Pessoais:** Atuei como Product Owner e desenvolvedora full-stack. Prototipei todas as telas no Figma e, no frontend em Vue.js, desenvolvi login e cadastro, recuperação de senha por e-mail, a tela de indicadores, as telas de logs e de administrador e a criação de eventos. No backend (Spring Boot), implementei a autenticação com JWT e Spring Security (vtk-87) e a formatação das mensagens de alerta enviadas ao Telegram pelo agendador. Também centralizei a documentação do projeto no repositório dedicado.
 
 <details>
 <summary><strong>Hard Skills</strong></summary>
 <br>
 
 - **Vue.js** — Uso com autonomia  
-  Responsável por 100% do frontend com Composition API, módulos independentes por domínio, composables reutilizáveis e componentes bem definidos.
+  Desenvolvimento das telas de login, recuperação de senha, indicadores, logs, administrador e eventos com a Composition API, composables reutilizáveis e componentes bem definidos.
 
 - **TypeScript** — Uso com autonomia  
-  Tipagem segura em todo o frontend, interfaces, composables e serviços HTTP com Axios e interceptors JWT.
+  Tipagem segura nas telas que desenvolvi, com interfaces, composables e serviços HTTP com Axios e interceptors JWT.
 
 - **Figma** — Uso com autonomia  
   Prototipação completa de todas as telas antes do desenvolvimento, do login ao painel administrativo.
 
 - **Java / Spring Boot** — Uso com autonomia  
-  Implementação do serviço de alertas Telegram com `@Scheduled`, `RestTemplate`, variáveis de ambiente e formatação Markdown.
+  Implementação da autenticação com JWT e Spring Security (configuração de segurança, filtro de autenticação e utilitário de tokens) e da formatação em Markdown das mensagens de alerta no agendador com `@Scheduled`.
 
 - **Docker** — Uso com ajuda  
   Configuração dos serviços via Docker Compose para execução local e ambiente de produção.
@@ -698,24 +752,24 @@ Implementei a integração entre o backend Spring Boot e a API do Telegram via `
 <summary><strong>Soft Skills</strong></summary>
 <br>
 
-- **Organização**  
+- **Organização** — Referência  
   Centralizei toda a documentação do projeto em um repositório dedicado, incluindo manual do usuário, guia de instalação e apresentações das três sprints. Quando um novo membro entrou no time na Sprint 2, ele conseguiu configurar o ambiente e entender o projeto sozinho em menos de um dia usando a documentação que produzi.
 
-- **Comunicação**  
-  Durante o desenvolvimento do sistema de alertas do Telegram, o cliente não tinha clareza sobre quais indicadores deveriam gerar alertas em nível "Atenção" versus "Crítico". Organizei uma reunião rápida, apresentei uma proposta de thresholds com base nos dados históricos dos radares e documentei os critérios acordados. Isso evitou que o serviço de alertas fosse reconfigurado múltiplas vezes.
+- **Comunicação** — Referência  
+  Durante o desenvolvimento do sistema de alertas do Telegram, o cliente não tinha clareza sobre quais indicadores deveriam gerar alertas em nível "Atenção" versus "Crítico". Organizei uma reunião rápida, apresentei uma proposta de limites de alerta com base nos dados históricos dos radares e documentei os critérios acordados. Isso evitou que o serviço de alertas fosse reconfigurado múltiplas vezes.
 
-- **Trabalho em equipe**  
+- **Trabalho em equipe** — Referência  
   A integração do Telegram exigiu alinhamento entre frontend e backend para definir como os alertas seriam exibidos na interface. Criei um documento compartilhado com o contrato de dados (formato da mensagem, severidade, campos obrigatórios) antes de começar a implementação, o que permitiu que frontend e backend fossem desenvolvidos em paralelo sem bloqueios.
 
-- **Resolução de problemas**  
-  Durante os testes do serviço de alertas, identificamos que o `@Scheduled` do Spring estava disparando para todas as regiões simultaneamente, sobrecarregando a API do Telegram com múltiplas requisições em milissegundos. Implementei um delay entre as chamadas usando `Thread.sleep` e reorganizei a lógica para agrupar os alertas por região antes de enviar, resolvendo o problema sem alterar a frequência de 5 minutos.
 
 </details>
 
 </details>
 
 ---
-# Strategic Cost Analytics (SCARS) (5º semestre)
+<a id="sem5"></a>
+
+## Strategic Cost Analytics — SCARS (5º semestre)
 ![Semestre](https://img.shields.io/badge/semestre-5%C2%BA%20%C2%B7%202026-FF69B4?logo=googledocs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
@@ -727,12 +781,16 @@ Implementei a integração entre o backend Spring Boot e a API do Telegram via `
 
 **Empresa Parceira:** SIATT — empresa de defesa e sistemas de alta tecnologia.
 
+> **Papel:** desenvolvedora nas trilhas de Desenvolvimento e DevOps · **Time:** Steam Ducks (9 pessoas) · **Sprints:** 3, precedidas de uma semana de planning · **Repositório:** [Steam-Ducks/strategic-cost-analytics](https://github.com/Steam-Ducks/strategic-cost-analytics)  
+> **Escopo entregue:** telas analíticas em Vue.js (Materiais, Horas, Consolidada e componentes derivados), monitoramento com Prometheus, Alertmanager e Grafana e testes de carga e de fumaça com K6 no CI/CD.  
+> **Fora do meu escopo:** trilha de qualidade (responsabilidade de outra pessoa do time), backend Django e banco PostgreSQL (outros integrantes).
+
 O SCARS é uma solução analítica voltada à consolidação e visualização de custos de projetos estratégicos, com um Data Warehouse capaz de integrar e organizar dados para análises multidimensionais de apoio à tomada de decisão.
 
 <p align="center">
-<img width="659" height="133" alt="image" src="https://github.com/user-attachments/assets/13d090d0-3d73-43ce-b6c0-5eb4d04ddaf5" />
+<img width="659" height="133" alt="image" src="docs/5-scars/img/01.png" />
   <br/><br/>
-  <a href="https://github.com/Steam-Ducks/strategic-cost-analytics?tab=readme-ov-file">
+  <a href="https://github.com/Steam-Ducks/strategic-cost-analytics">
     <img src="https://img.shields.io/badge/Repositório-GitHub-FF69B4?logo=github&logoColor=white" alt="Repositório" />
   </a>
 </p>
@@ -740,7 +798,7 @@ O SCARS é uma solução analítica voltada à consolidação e visualização d
 <details>
   <summary>Detalhes do projeto</summary>
 
-![Brown Minimalist Welcome Message X_Twitter Header](https://github.com/user-attachments/assets/f3d75862-9269-4cc3-8754-7818520bc0f6)
+![Brown Minimalist Welcome Message X_Twitter Header](docs/comum/img/03.png)
 
 **Contexto:** Desenvolvimento de uma solução para consolidar dados estratégicos de projetos, programas, materiais, horas técnicas e indicadores orçamentários da SIATT.
 
@@ -765,29 +823,29 @@ O SCARS é uma solução analítica voltada à consolidação e visualização d
 </p>
 
 
-<img width="930" height="163" alt="image" src="https://github.com/user-attachments/assets/fe45a5b8-5aa1-4589-880c-0f9ab8c7d89d" />
+<img width="930" height="163" alt="image" src="docs/comum/img/04.png" />
 
 
 <details>
-  <summary><strong>Trilha de Desenvolvimento</strong></summary>
+  <summary><h3>Trilha de Desenvolvimento</h3></summary>
 
 <details>
   <summary><strong>Tela de Materiais</strong></summary>
 
-A tela de Materiais foi desenvolvida com base no wireframe elaborado pelo Product Owner durante a Sprint 1, buscando traduzir os requisitos de negócio em uma interface funcional, intuitiva e orientada à tomada de decisão. A implementação contemplou os seguintes elementos:
+Desenvolvi a tela de Materiais a partir do wireframe que o Product Owner elaborou na Sprint 1, traduzindo os requisitos de negócio em uma interface orientada à tomada de decisão. Implementei os seguintes elementos:
 
 **Cards de KPIs (indicadores-chave)**
 Posicionados no topo da tela, oferecem uma visão executiva e imediata dos principais números: custo total, total de itens e custo médio por item. Esses indicadores permitem que o usuário compreenda o panorama geral antes de aprofundar a análise nos dados detalhados.
 
-<img width="1340" height="556" alt="Captura de tela 2026-04-05 183000" src="https://github.com/user-attachments/assets/f515674f-aef1-475c-9790-cb0d1d9dc437" />
+<img width="1340" height="556" alt="Captura de tela 2026-04-05 183000" src="docs/5-scars/img/02.png" />
 
 **Camada de filtros dinâmicos**
-Foi implementado um conjunto de filtros interativos — período, programa, projeto, material, fornecedor, categoria do material e busca textual — que possibilitam ao usuário refinar a visualização conforme sua necessidade específica, tornando a análise mais precisa e personalizada.
+Implementei filtros interativos por período, programa, projeto, material, fornecedor, categoria do material e busca textual, que permitem ao usuário refinar a visualização conforme a sua necessidade.
 
-<img width="1338" height="335" alt="Captura de tela 2026-04-05 183010" src="https://github.com/user-attachments/assets/b5858d8b-fb51-450c-ae78-158979129113" />
+<img width="1338" height="335" alt="Captura de tela 2026-04-05 183010" src="docs/5-scars/img/03.png" />
 
 **Visualizações gráficas**
-Para facilitar a interpretação dos dados, foram desenvolvidos gráficos que apresentam:
+Para facilitar a interpretação dos dados, desenvolvi gráficos que apresentam:
 - Top 10 materiais por custo
 - Top 10 materiais por quantidade
 - Custo por projeto
@@ -795,7 +853,7 @@ Para facilitar a interpretação dos dados, foram desenvolvidos gráficos que ap
 
 Essas visualizações permitem identificar rapidamente padrões, tendências e materiais/projetos com maior impacto financeiro.
 
-<img width="1337" height="485" alt="Captura de tela 2026-04-05 183018" src="https://github.com/user-attachments/assets/74fe554b-be54-402b-b650-023c3c8da109" />
+<img width="1337" height="485" alt="Captura de tela 2026-04-05 183018" src="docs/5-scars/img/04.png" />
 
 **Tabela detalhada com paginação**
 Complementando os gráficos, uma tabela detalhada apresenta os dados em nível granular, com paginação para garantir bom desempenho mesmo diante de grandes volumes de registros, além de facilitar a consulta individual de itens.
@@ -805,7 +863,7 @@ Complementando os gráficos, uma tabela detalhada apresenta os dados em nível g
 <details>
   <summary><strong>Tela de Horas</strong></summary>
 
-Assim como a tela de Materiais, a tela de Horas foi construída para oferecer uma visão analítica do esforço técnico investido em cada projeto, permitindo o acompanhamento de custo e produtividade da equipe ao longo do tempo. A implementação contemplou os seguintes elementos:
+Assim como a de Materiais, construí a tela de Horas para oferecer uma visão analítica do esforço técnico investido em cada projeto, permitindo acompanhar o custo e a produtividade da equipe ao longo do tempo. Implementei os seguintes elementos:
 
 **Indicadores e tabela analítica**
 
@@ -813,37 +871,39 @@ A tela exibe indicadores-chave sobre as horas técnicas — como total de horas 
 
 **Camada de filtros dinâmicos**
 
-Foi implementado um conjunto robusto de filtros globais, permitindo refinar a investigação do esforço técnico sob diferentes perspectivas: período, programa, projeto, colaborador (por nome do recurso), papel (ex.: Desenvolvedor Sênior, Gerente de Projeto) e tarefa específica. Todos os gráficos e tabelas da tela são atualizados automaticamente após a aplicação de qualquer combinação de filtros — inclusive combinações múltiplas, como papel + projeto.
+Implementei filtros globais por período, programa, projeto, colaborador (pelo nome do recurso), papel (ex.: Desenvolvedor Sênior, Gerente de Projeto) e tarefa, e validei as combinações de filtros com os componentes analíticos atualizando em conjunto, inclusive combinações múltiplas, como papel e projeto.
 
-**Validações realizadas**
+**O que validei**
 - Verificação da filtragem por colaborador, papel e tarefa específica, individualmente;
 - Verificação da combinação de múltiplos filtros aplicados simultaneamente;
 - Verificação da atualização automática dos componentes analíticos após a aplicação dos filtros;
 - Verificação da formatação correta dos valores numéricos e monetários exibidos.
+
+Os casos mais delicados ficaram cobertos por testes automatizados: no backend, os filtros por programa e projeto, isolados e combinados, e o período ou a data inicial inválidos, que respondem 400 ([SCA-251](https://github.com/Steam-Ducks/sca-server/commit/55b6e403d04c18901994f756c271b9b51d68c7d3)); no frontend, a lista de projetos restrita ao programa selecionado e a limpeza dos filtros restaurando todos os registros ([SCA-252](https://github.com/Steam-Ducks/sca-client/commit/ef218cdc4153939a8f83a82fd504821e220b6d72)).
 
 </details>
 
 <details>
   <summary><strong>Evolução Temporal das Horas</strong></summary>
 
-Atendendo à necessidade do analista de acompanhar o ritmo de execução do projeto ao longo do tempo, foi desenvolvido um gráfico de série temporal dedicado à evolução das horas técnicas registradas. Essa visualização complementa os indicadores estáticos da tela de Horas, trazendo uma dimensão temporal que permite identificar tendências, picos de esforço e possíveis desacelerações no ritmo da equipe.
+Atendendo à necessidade do analista de acompanhar o ritmo de execução do projeto ao longo do tempo, desenvolvi um gráfico de série temporal dedicado à evolução das horas técnicas registradas. Essa visualização complementa os indicadores estáticos da tela de Horas, trazendo uma dimensão temporal que permite identificar tendências, picos de esforço e possíveis desacelerações no ritmo da equipe.
 
 O gráfico exibe, período a período, a soma total de horas trabalhadas, permitindo observar de forma clara se o esforço técnico está aumentando, se mantendo estável ou diminuindo ao longo do ciclo de vida do projeto. Essa leitura é especialmente útil para gestores e analistas que precisam antecipar gargalos de capacidade da equipe ou justificar variações de custo relacionadas à mão de obra técnica.
 
-<img width="532" height="258" alt="Captura de tela 2026-05-15 203505" src="https://github.com/user-attachments/assets/0552ca60-2b55-4826-9018-e1db79ba3038" />
+<img width="532" height="258" alt="Captura de tela 2026-05-15 203505" src="docs/5-scars/img/05.png" />
 
 **Comportamento e regras de negócio**
 
-A implementação seguiu os seguintes critérios de aceitação:
+Segui os seguintes critérios de aceitação:
 - Exibição da evolução temporal das horas de forma agregada por período (mês);
 - Respeito integral aos filtros globais aplicados na tela (período, programa, projeto, colaborador, papel e tarefa), refletindo automaticamente qualquer refinamento feito pelo usuário;
 - Ordenação cronológica correta dos períodos no eixo horizontal do gráfico, evitando inconsistências na leitura da tendência;
 - Exibição precisa dos valores agregados por período, com formatação numérica adequada;
 - Tratamento específico para períodos sem horas registradas, evitando quebras visuais ou lacunas mal interpretadas no gráfico.
 
-**Validações realizadas**
+**O que validei**
 
-Para garantir a confiabilidade da funcionalidade, foram validados os seguintes cenários de teste:
+Para garantir a confiabilidade da funcionalidade, validei os seguintes cenários de teste:
 - Verificação da correta construção da linha de evolução temporal;
 - Verificação da responsividade do gráfico frente à aplicação de diferentes filtros;
 - Verificação do comportamento da visualização em cenários de ausência de dados em determinados períodos.
@@ -855,23 +915,23 @@ Essa funcionalidade fecha o ciclo analítico da tela de Horas, unindo indicadore
 <details>
   <summary><strong>Composição de Custo (Materiais vs. Horas Técnicas)</strong></summary>
 
-Atendendo à necessidade do gestor de compreender o peso relativo de cada componente no custo total do projeto, foi desenvolvido um gráfico comparativo de composição de custo, contrastando os valores de materiais e de horas técnicas de forma visual e imediata.
+Atendendo à necessidade do gestor de compreender o peso relativo de cada componente no custo total do projeto, desenvolvi um gráfico comparativo de composição de custo, contrastando os valores de materiais e de horas técnicas de forma visual e imediata.
 
-A visualização foi construída em formato de gráfico de rosca (donut chart), destacando de forma clara a proporção entre os dois principais fatores de custo do projeto. Essa leitura rápida permite ao gestor identificar, sem precisar navegar por tabelas detalhadas, se o projeto tem seu custo mais concentrado em materiais ou em mão de obra técnica — informação relevante tanto para negociações com fornecedores quanto para decisões de alocação de equipe.
+Construí a visualização como um gráfico de rosca, destacando de forma clara a proporção entre os dois principais fatores de custo do projeto. Essa leitura rápida permite ao gestor identificar, sem precisar navegar por tabelas detalhadas, se o projeto tem seu custo mais concentrado em materiais ou em mão de obra técnica — informação relevante tanto para negociações com fornecedores quanto para decisões de alocação de equipe.
 
-<img width="595" height="330" alt="Captura de tela de 2026-03-13 21-46-09" src="https://github.com/user-attachments/assets/e9a7eebb-c612-4704-9c78-26fcc8abac8f" />
+<img width="595" height="330" alt="Captura de tela de 2026-03-13 21-46-09" src="docs/5-scars/img/06.png" />
 
 **Comportamento e regras de negócio**
 
-A implementação seguiu os seguintes critérios de aceitação:
+Segui os seguintes critérios de aceitação:
 - Exibição da composição entre materiais e horas técnicas em um único componente visual;
 - Apresentação tanto em valores percentuais quanto em valores absolutos, conforme aplicável ao contexto analisado;
 - Respeito integral aos filtros ativos na tela, recalculando a composição de acordo com o recorte de dados selecionado;
 - Atualização automática da visualização sempre que uma nova fatia de dados (período, programa ou projeto) é selecionada.
 
-**Validações realizadas**
+**O que validei**
 
-Para garantir a confiabilidade da funcionalidade, foram validados os seguintes cenários de teste:
+Para garantir a confiabilidade da funcionalidade, validei os seguintes cenários de teste:
 - Verificação da correta composição percentual entre materiais e horas técnicas;
 - Verificação da exatidão dos valores absolutos exibidos;
 - Verificação da atualização da visualização em resposta à aplicação de filtros.
@@ -883,27 +943,27 @@ Essa funcionalidade complementa a Tela Consolidada, oferecendo uma camada adicio
 <details>
   <summary><strong>Tela Consolidada (Materiais e Horas)</strong></summary>
 
-Atendendo à necessidade do gestor de comparar, em uma única visão, os dois principais componentes de custo do projeto — materiais e horas técnicas —, foi desenvolvida a tela Consolidado, reunindo indicadores, gráficos comparativos e uma tabela detalhada em um único painel gerencial.
+Atendendo à necessidade do gestor de comparar, em uma única visão, os dois principais componentes de custo do projeto (materiais e horas técnicas), desenvolvi a tela Consolidada, reunindo indicadores, gráficos comparativos e uma tabela detalhada em um único painel gerencial.
 
 **Resumo Geral (Cards de KPIs)**
 
 No topo da tela, três cards apresentam a visão executiva imediata do contexto selecionado: **Custo Total Consolidado**, **Total de Materiais** e **Total de Horas Técnicas**, cada um exibindo também o percentual de participação em relação ao custo total. Essa camada permite que o gestor compreenda, em segundos, a magnitude e a distribuição do custo antes de aprofundar a análise.
 
-<img width="586" height="357" alt="Captura de tela de 2026-03-13 22-19-24" src="https://github.com/user-attachments/assets/2686fb37-476b-4edc-9aaa-be0513ed7f01" />
+<img width="586" height="357" alt="Captura de tela de 2026-03-13 22-19-24" src="docs/5-scars/img/07.png" />
 
 **Filtros de Consolidação**
 
-Foi implementada uma camada de filtros globais — período, programa e projeto — que impactam simultaneamente todos os componentes analíticos da tela (cards, gráficos e tabela), garantindo consistência entre as diferentes visualizações independentemente do recorte de dados escolhido.
+Implementei filtros globais por período, programa e projeto, que afetam ao mesmo tempo todos os componentes analíticos da tela (cards, gráficos e tabela), garantindo consistência entre as diferentes visualizações independentemente do recorte de dados escolhido.
 
 **Gráficos comparativos**
 
-Para facilitar a leitura gerencial, foram desenvolvidas três visualizações complementares:
+Para facilitar a leitura gerencial, desenvolvi quatro visualizações complementares:
 - **Custo Consolidado por Programa**: gráfico de barras comparando o custo total entre os diferentes programas (Infraestrutura, Desenvolvimento, Segurança, Cloud);
-- **Custo Consolidado por Projeto**: gráfico de barras horizontais rankeando os projetos por custo total, facilitando a identificação dos maiores consumidores de orçamento;
+- **Custo Consolidado por Projeto**: gráfico de barras horizontais que ordena os projetos por custo total, facilitando a identificação dos maiores consumidores de orçamento;
 - **Composição: Materiais vs. Horas Técnicas**: gráfico de rosca exibindo a proporção percentual entre os dois componentes de custo;
 - **Comparação Histórica entre Períodos**: gráfico de linha exibindo a evolução do custo total consolidado ao longo dos meses, permitindo identificar tendências de aumento ou redução de gastos.
 
-<img width="593" height="433" alt="Captura de tela de 2026-03-13 22-20-07" src="https://github.com/user-attachments/assets/2d855035-858b-4678-bab0-10f5b3b63f3b" />
+<img width="593" height="433" alt="Captura de tela de 2026-03-13 22-20-07" src="docs/5-scars/img/08.png" />
 
 **Tabela Consolidada**
 
@@ -918,7 +978,7 @@ A tela conta ainda com um botão de exportação, permitindo ao gestor gerar um 
 - Os custos de materiais refletem apenas a quantidade **comprometida/alocada** ao projeto, evitando distorções por estoque não utilizado;
 - Todos os componentes da tela respeitam os filtros globais aplicados, garantindo consistência entre indicadores, gráficos e tabela.
 
-**Validações realizadas**
+**O que validei**
 
 - Validação da exibição correta da tela e de seus componentes;
 - Validação dos gráficos consolidados;
@@ -930,21 +990,21 @@ A tela conta ainda com um botão de exportação, permitindo ao gestor gerar um 
 <details>
   <summary><strong>Tabela-resumo de Validação</strong></summary>
 
-Atendendo à necessidade do analista de validar e comparar os valores apresentados nos gráficos do dashboard, foi desenvolvida uma tabela-resumo posicionada no rodapé da tela, reunindo os principais agregados do contexto selecionado.
+Atendendo à necessidade do analista de validar e comparar os valores apresentados nos gráficos do dashboard, desenvolvi uma tabela-resumo posicionada no rodapé da tela, reunindo os principais agregados do contexto selecionado.
 
 Essa funcionalidade nasceu de uma demanda de confiabilidade: gráficos facilitam a leitura visual de tendências, mas não substituem a necessidade de conferência numérica precisa. A tabela-resumo funciona justamente como essa camada de checagem, permitindo ao analista confirmar, número a número, que os valores exibidos graficamente correspondem aos dados agregados reais.
 
 **Comportamento e regras de negócio**
 
-A implementação seguiu os seguintes critérios de aceitação:
+Segui os seguintes critérios de aceitação:
 - Exibição da tabela-resumo na parte inferior da página, funcionando como camada final de consulta após a análise gráfica;
 - Respeito integral aos filtros aplicados no contexto da tela, refletindo automaticamente qualquer refinamento feito pelo usuário;
 - Suporte à ordenação de colunas, quando aplicável, permitindo ao analista reorganizar a visualização conforme sua necessidade de investigação;
 - Exibição dos valores com formatação correta (moeda, casas decimais), garantindo leitura precisa e sem ambiguidades.
 
-**Validações realizadas**
+**O que validei**
 
-Para garantir a confiabilidade da funcionalidade, foram validados os seguintes cenários de teste:
+Para garantir a confiabilidade da funcionalidade, validei os seguintes cenários de teste:
 - Verificação da exibição correta da tabela;
 - Verificação da resposta da tabela à aplicação de filtros;
 - Verificação do comportamento de ordenação das colunas, quando aplicável.
@@ -956,7 +1016,7 @@ Essa funcionalidade reforça a confiabilidade de todo o painel analítico, dando
 <details>
   <summary><strong>Indicador de Desvio Orçamentário</strong></summary>
 
-Foi implementado um indicador visual do **desvio percentual** dos projetos em relação ao orçamento estimado. Essa funcionalidade permite ao gestor identificar rapidamente o nível de consumo do orçamento — se está dentro do esperado, próximo do limite ou já ultrapassado — antecipando decisões corretivas antes que o estouro orçamentário se torne crítico.
+Implementei um indicador visual do **desvio percentual** dos projetos em relação ao orçamento estimado. Essa funcionalidade permite ao gestor identificar rapidamente o nível de consumo do orçamento — se está dentro do esperado, próximo do limite ou já ultrapassado — antecipando decisões corretivas antes que o estouro orçamentário se torne crítico.
 
 **Comportamento e regras de negócio**
 
@@ -969,7 +1029,7 @@ Foi implementado um indicador visual do **desvio percentual** dos projetos em re
 <details>
   <summary><strong>Data da Última Atualização</strong></summary>
 
-Para garantir transparência e confiabilidade das informações apresentadas, foi adicionada a exibição da **data e hora da última atualização dos dados** diretamente nos contextos analíticos relevantes da aplicação. Com isso, o usuário consegue verificar, a qualquer momento, se as informações exibidas estão atualizadas antes de basear qualquer decisão nelas.
+Para garantir transparência e confiabilidade das informações apresentadas, adicionei a exibição da **data e hora da última atualização dos dados** diretamente nos contextos analíticos relevantes da aplicação. Com isso, o usuário consegue verificar, a qualquer momento, se as informações exibidas estão atualizadas antes de basear qualquer decisão nelas.
 
 **Comportamento e regras de negócio**
 
@@ -977,7 +1037,7 @@ Para garantir transparência e confiabilidade das informações apresentadas, fo
 - Atualização do valor exibido conforme a carga de dados mais recente;
 - Origem do timestamp definida a partir da última importação/consolidação de dados.
 
-**Validações realizadas**
+**O que validei**
 - Verificação da exibição correta de data/hora;
 - Verificação da atualização do valor após uma nova carga de dados.
 
@@ -986,64 +1046,56 @@ Para garantir transparência e confiabilidade das informações apresentadas, fo
 </details>
 
 <details>
-  <summary><strong>Trilha DevOps</strong></summary>
+  <summary><h3>Trilha de DevOps</h3></summary>
 
 <details>
   <summary><strong>Monitoramento</strong></summary>
 
 **Monitoramento Contínuo**
 
-A implementação de monitoramento contínuo foi integrada diretamente ao pipeline de CI/CD, garantindo que a qualidade e a performance do sistema fossem validadas em cada Pull Request antes de qualquer promoção para ambientes superiores.
+Integrei o monitoramento contínuo ao pipeline de CI/CD, garantindo que a qualidade e o desempenho do sistema fossem validados em cada Pull Request antes de qualquer promoção para ambientes superiores.
 
 **Pipeline de validação automatizada**
 
 A cada PR aberto, o CI executava automaticamente:
 
-<img width="1354" height="602" alt="Captura de tela 2026-06-14 201239" src="https://github.com/user-attachments/assets/9d607edf-da65-4a92-bd89-8791657b8446" />
+<img width="1354" height="602" alt="Captura de tela 2026-06-14 201239" src="docs/5-scars/img/09.png" />
 
 - **Testes de fumaça (smoke tests)**: validação rápida das funcionalidades críticas, garantindo que o sistema estava operacional e livre de falhas básicas antes de prosseguir.
-- **Testes de carga (load tests)**: utilizando o K6, simulávamos cenários de uso para avaliar o comportamento do sistema sob diferentes volumes de requisições, identificando possíveis gargalos de performance ainda em estágio inicial do desenvolvimento.
+- **Testes de carga (load tests)**: utilizando o K6, simulei cenários de uso para avaliar o comportamento do sistema sob diferentes volumes de requisições, identificando possíveis gargalos de desempenho ainda em estágio inicial do desenvolvimento.
 
-<img width="1358" height="669" alt="Captura de tela 2026-06-14 201403" src="https://github.com/user-attachments/assets/6eba88b0-4c92-4f9e-8166-186373712677" />
+<img width="1358" height="669" alt="Captura de tela 2026-06-14 201403" src="docs/5-scars/img/10.png" />
 
-**Fluxo de deploy**
+**Fluxo de implantação**
 
-Após a aprovação nos testes automatizados, o pipeline realizava o deploy automático em ambiente de **staging**, permitindo validação em condições próximas às de produção. A promoção para **produção**, por sua vez, exigia **aprovação manual**, adicionando uma camada extra de segurança e controle humano sobre mudanças que impactariam o ambiente real dos usuários.
+Após a aprovação nos testes automatizados, o pipeline fazia a implantação (deploy) automática no ambiente de **homologação (staging)**, permitindo validação em condições próximas às de produção. A promoção para **produção**, por sua vez, exigia **aprovação manual**, adicionando uma camada extra de segurança e controle humano sobre mudanças que impactariam o ambiente real dos usuários.
 
 **Observabilidade com Prometheus e Grafana**
 
-Os dados de performance coletados durante os testes e durante a operação dos ambientes eram exportados do **Prometheus** para o **Grafana**, onde foram construídos dashboards específicos tanto para o ambiente de staging quanto para o de produção. Essa separação permitiu:
+Os dados de desempenho coletados durante os testes e a operação dos ambientes eram exportados do **Prometheus** para o **Grafana**, onde construí dashboards específicos para o ambiente de homologação e para o de produção. Essa separação permitiu:
 
-<img width="1355" height="596" alt="Captura de tela 2026-06-14 201500" src="https://github.com/user-attachments/assets/39c430cb-39a4-4baa-8901-209f5c41822c" />
+<img width="1355" height="596" alt="Captura de tela 2026-06-14 201500" src="docs/5-scars/img/11.png" />
 
 - Comparar o comportamento do sistema entre os dois ambientes;
-- Identificar regressões de performance antes que chegassem aos usuários finais;
-- Acompanhar métricas-chave (throughput, latência, taxa de erros) de forma visual e em tempo real.
+- Identificar regressões de desempenho antes que chegassem aos usuários finais;
+- Acompanhar métricas-chave (vazão de requisições, ou throughput, latência e taxa de erros) de forma visual e em tempo real.
 
-<img width="1353" height="597" alt="Captura de tela 2026-06-14 200618" src="https://github.com/user-attachments/assets/8fa25ec5-0593-41e6-a1cf-fc2ba2179e3d" />
+<img width="1353" height="597" alt="Captura de tela 2026-06-14 200618" src="docs/5-scars/img/12.png" />
 
-Essa abordagem consolidou um ciclo de feedback rápido, unindo testes automatizados, aprovação controlada e observabilidade — reduzindo riscos de deploys problemáticos e aumentando a confiabilidade do sistema em produção.
+Essa abordagem consolidou um ciclo de feedback rápido, unindo testes automatizados, aprovação controlada e observabilidade — reduzindo o risco de implantações problemáticas e aumentando a confiabilidade do sistema em produção.
 
-<img width="903" height="74" alt="Captura de tela 2026-07-08 201133" src="https://github.com/user-attachments/assets/7325c6d5-aff5-4699-ac44-b595e6215064" />
-
-**Ferramentas e Tecnologias**
-
-- **Prometheus / Grafana** — Uso com autonomia
-  Configuração de targets de scraping, regras de alerta e provisionamento automático de dashboards. Construção de dashboards customizados para ambientes de staging e produção, com acompanhamento de métricas-chave (throughput, latência, taxa de erros). Escrita de queries PromQL para consultas e visualizações específicas. Integração do fluxo de coleta e exportação de métricas ao pipeline de CI/CD, permitindo observabilidade contínua a cada deploy.
-
-- **K6** — Uso com autonomia
-  Escrita de scripts de teste de carga e teste de fumaça (smoke tests), simulando cenários de uso com diferentes volumes de requisições. Definição de thresholds (limites) para métricas como tempo de resposta, taxa de erro e throughput. Integração dos testes ao pipeline de CI/CD, executando validações automatizadas a cada Pull Request antes da promoção para staging.
+<img width="903" height="74" alt="Captura de tela 2026-07-08 201133" src="docs/5-scars/img/13.png" />
 
 </details>
 
 <details>
   <summary><strong>Documentação</strong></summary>
 
-Como etapa final do processo, foram elaboradas duas documentações distintas, cada uma direcionada a um público específico e com objetivos complementares:
+Como etapa final do processo, elaborei duas documentações distintas, cada uma direcionada a um público específico e com objetivos complementares:
 
 **Documentação para o cliente (manutenção do produto)**
 
-Voltada para o cliente/stakeholder do produto, essa documentação teve como foco orientar a manutenção contínua da aplicação, contemplando:
+Voltada para o cliente do produto, essa documentação teve como foco orientar a manutenção contínua da aplicação, contemplando:
 - Visão geral da arquitetura e principais componentes do sistema;
 - Procedimentos de manutenção recorrente (rotinas, atualizações, boas práticas);
 - Passo a passo para identificação e resolução de problemas comuns;
@@ -1055,29 +1107,28 @@ O objetivo foi garantir autonomia ao cliente para lidar com questões básicas d
 
 Já a segunda documentação foi elaborada pensando na transição de responsabilidades para o time de DevOps que assumiria o projeto posteriormente. Essa documentação teve caráter mais técnico e operacional, cobrindo:
 - Detalhamento da infraestrutura e do pipeline de CI/CD implementado;
-- Configuração dos ambientes de staging e produção;
+- Configuração dos ambientes de homologação e produção;
 - Processo de monitoramento (Prometheus, Grafana) e testes automatizados (K6);
-- Fluxo de deploy, incluindo etapas de aprovação e possíveis pontos de atenção;
-- Diretrizes para troubleshooting em cenários mais complexos.
+- Fluxo de implantação, incluindo etapas de aprovação e possíveis pontos de atenção;
+- Diretrizes para resolução de problemas em cenários mais complexos.
 
 Essa documentação teve como propósito assegurar uma transição de conhecimento fluida, permitindo que o time de DevOps compreendesse rapidamente as decisões técnicas tomadas e desse continuidade ao projeto com segurança e eficiência.
 
-Neste link está disponível toda a documentação referente ao planejamento, desenvolvimento e entrega da aplicação, incluindo também as diretrizes de manutenção:
-[Entrega do projeto](https://github.com/mariinetic/portfolio-tgbd-fatec/tree/main/docs/5-scars)
+Os dois documentos foram entregues ao cliente e ao time de DevOps e, por conterem informações confidenciais, não estão publicados neste portfólio.
 
 </details>
 
 </details>
 <details>
-  <summary><strong>Fixes e Extras</strong></summary>
+  <summary><h3>Correções e melhorias extras</h3></summary>
 
-Além das funcionalidades principais, diversos ajustes técnicos, correções e melhorias de qualidade foram realizados ao longo do desenvolvimento da aplicação — tanto no backend quanto no frontend —, garantindo estabilidade, segurança e aderência às boas práticas de engenharia de software.
+Além das funcionalidades principais, realizei diversos ajustes técnicos, correções e melhorias de qualidade ao longo do desenvolvimento da aplicação — tanto no backend quanto no frontend — garantindo estabilidade, segurança e aderência às boas práticas de engenharia de software.
 
 <details>
   <summary><strong>Backend</strong></summary>
 
 **Segurança**
-- [Correção de credencial hard-coded](https://github.com/Steam-Ducks/sca-server/commit/76bb5135ea1b613fc76f4528f39d3d645b3da9bf) no código-fonte, movendo o valor para variável de ambiente;
+- [Correção de credencial fixa no código-fonte](https://github.com/Steam-Ducks/sca-server/commit/76bb5135ea1b613fc76f4528f39d3d645b3da9bf), movendo o valor para variável de ambiente;
 - [Implementação de configuração obrigatória de secret key](https://github.com/Steam-Ducks/sca-server/commit/07dfe8375c14b4df41fabb3f80cb755ce28c6ddb) via variável de ambiente, evitando o uso de chaves padrão em produção.
 
 **Qualidade de código e CI/CD**
@@ -1085,7 +1136,7 @@ Além das funcionalidades principais, diversos ajustes técnicos, correções e 
 - [Padronização de formatação de código com Black](https://github.com/Steam-Ducks/sca-server/commit/8eb6e937d41555a6ae9fdbd7700d9cb9a4341f8a);
 - [Ajuste de configuração do SonarCloud](https://github.com/Steam-Ducks/sca-server/commit/d9621c36e29affca0ddaad5621c91dbbe5d88a1b) para análise estática de qualidade;
 - [Remoção de import não utilizado](https://github.com/Steam-Ducks/sca-server/commit/d3743e0e695700738142b65ef30a84ee1751da9c) em `core/urls.py`;
-- Correções pontuais de lint e formatação em diferentes features, como no [filtro por período](https://github.com/Steam-Ducks/sca-server/commit/6db00ca4fcd2e0f929d8d37c83e1a633d780dd89) e nos [filtros de materiais](https://github.com/Steam-Ducks/sca-server/commit/1addfd04e7d156720f10f7c27fe3c7bd14246b41);
+- Correções pontuais de lint e formatação em diferentes funcionalidades, como no [filtro por período](https://github.com/Steam-Ducks/sca-server/commit/6db00ca4fcd2e0f929d8d37c83e1a633d780dd89) e nos [filtros de materiais](https://github.com/Steam-Ducks/sca-server/commit/1addfd04e7d156720f10f7c27fe3c7bd14246b41);
 - Correções de cobertura e execução de testes automatizados (Tests & Coverage), como no [filtro por período](https://github.com/Steam-Ducks/sca-server/commit/a37aa485e849bee5558cf903a526538ad5139522) e nos [filtros de materiais](https://github.com/Steam-Ducks/sca-server/commit/5af8541201c6cd55671b1a72d5b786d4a11020c6).
 
 **Testes automatizados**
@@ -1100,7 +1151,7 @@ Além das funcionalidades principais, diversos ajustes técnicos, correções e 
 
 **Monitoramento**
 - [Limpeza e reorganização do backend de monitoramento](https://github.com/Steam-Ducks/sca-server/commit/8d06bc8c3dde16ad0f973c8364e3978d2bcca66f), removendo código obsoleto;
-- [Correção no staging gate](https://github.com/Steam-Ducks/sca-server/commit/4eb1e726c9014abc58de562159c4f2450c584a2c) da pipeline de CI voltada ao ambiente de staging;
+- [Correção na etapa de liberação (staging gate)](https://github.com/Steam-Ducks/sca-server/commit/4eb1e726c9014abc58de562159c4f2450c584a2c) do pipeline de CI voltado ao ambiente de homologação;
 - [Adição de alertas](https://github.com/Steam-Ducks/sca-server/commit/06491745504cf5db2ea7e40375a6a935ee59a2a5) e [integração com Grafana Cloud](https://github.com/Steam-Ducks/sca-server/commit/656d1609da637d9b81ce188d5f53eef2b273db19), com ajustes finos nos dashboards do K6.
 
 Esses ajustes, embora não visíveis diretamente na interface, foram fundamentais para manter a confiabilidade, a segurança e a manutenibilidade da API ao longo de toda a evolução do projeto.
@@ -1114,7 +1165,7 @@ Esses ajustes, embora não visíveis diretamente na interface, foram fundamentai
 - [Correção de configuração do CI (ci.yml) e das propriedades do Sonar](https://github.com/Steam-Ducks/sca-client/commit/4acaeb710de02d999bc112081ad20174f90db42d);
 - [Correção de Lint e Type Check](https://github.com/Steam-Ducks/sca-client/commit/1cc3f5b9945bfb1e5f89a2a4800e8a6539542cd3) no pipeline de CI;
 - [Correção de problemas apontados pelo SonarCloud](https://github.com/Steam-Ducks/sca-client/commit/0f858f0f6d070dad466b39c61cd6bee09a395caf) no frontend;
-- Correções pontuais de lint e formatação em features específicas, como no [gráfico de materiais vs. horas técnicas](https://github.com/Steam-Ducks/sca-client/commit/f58158ee0f309810c9663bfa0d168a19b2cb1ce4) e nos [indicadores da tela de horas](https://github.com/Steam-Ducks/sca-client/commit/ac26f006b13d2a1f78ebde55906b902d31d6c48a).
+- Correções pontuais de lint e formatação em funcionalidades específicas, como no [gráfico de materiais vs. horas técnicas](https://github.com/Steam-Ducks/sca-client/commit/f58158ee0f309810c9663bfa0d168a19b2cb1ce4) e nos [indicadores da tela de horas](https://github.com/Steam-Ducks/sca-client/commit/ac26f006b13d2a1f78ebde55906b902d31d6c48a).
 
 **Testes automatizados**
 - [Implementação de testes de frontend para métricas de monitoramento](https://github.com/Steam-Ducks/sca-client/commit/612f858dd17ac275b0284f832b5e9a4fb5001cfd), com [correção posterior dos testes unitários](https://github.com/Steam-Ducks/sca-client/commit/e2d1c56b2fdfafd29882beda495a8d2a0a9e3997);
@@ -1124,7 +1175,7 @@ Esses ajustes, embora não visíveis diretamente na interface, foram fundamentai
 
 **Refatoração e utilitários compartilhados**
 
-Como parte de uma etapa de consolidação técnica, foram extraídos utilitários compartilhados entre as diferentes telas, reduzindo duplicação de código e padronizando comportamentos comuns da aplicação:
+Como parte de uma etapa de consolidação técnica, extraí utilitários compartilhados entre as diferentes telas, reduzindo duplicação de código e padronizando comportamentos comuns da aplicação:
 - [Criação de utilitários compartilhados de formatação](https://github.com/Steam-Ducks/sca-client/commit/64c16fd94508959720b61359572d800c2a1a4d1e) (moeda, datas, números), reutilizados por todas as telas analíticas;
 - [Criação de um composable compartilhado de exportação](https://github.com/Steam-Ducks/sca-client/commit/fa52f88f723e3ae092b5c108be64d023fd122531), centralizando a lógica de exportação de relatórios;
 - [Criação de um utilitário compartilhado de construção de queries](https://github.com/Steam-Ducks/sca-client/commit/6673afb17ed6c5dbe2d738649a59f3908f0ec646), padronizando a forma como os filtros são convertidos em parâmetros de requisição;
@@ -1134,8 +1185,8 @@ Como parte de uma etapa de consolidação técnica, foram extraídos utilitário
 - [Conexão dos utilitários de ETL do frontend com o backend](https://github.com/Steam-Ducks/sca-client/commit/2c02cf2789f133ff7930fcd3fa4b6e5b3c6d215e) para rastreamento de logs;
 - [Limpeza e reorganização do monitoramento no frontend](https://github.com/Steam-Ducks/sca-client/commit/6d9d565c2e38611fb5fca51a6ee636e4155e7793), removendo código obsoleto.
 
-**Deploy**
-- [Deploy do Frontend para o ambiente de Produção](https://github.com/Steam-Ducks/sca-client/commit/d825ee1eec6b6e311d7d2d6d2c62f57340420f55).
+**Implantação**
+- [Implantação do frontend no ambiente de produção](https://github.com/Steam-Ducks/sca-client/commit/d825ee1eec6b6e311d7d2d6d2c62f57340420f55).
 
 Assim como no backend, esses ajustes garantiram que a aplicação frontend evoluísse de forma sustentável, com código limpo, testado e alinhado entre as diferentes telas do sistema.
 
@@ -1143,7 +1194,7 @@ Assim como no backend, esses ajustes garantiram que a aplicação frontend evolu
 
 </details>
 
-<img width="933" height="153" alt="image" src="https://github.com/user-attachments/assets/051ad8aa-9248-4dee-804f-7dcf9d5fb227" />
+<img width="933" height="153" alt="image" src="docs/comum/img/05.png" />
 
 **Contribuições Pessoais:** Atuei nas trilhas de Desenvolvimento e DevOps. Na trilha de Desenvolvimento, implementei a tela de Materiais completa com Vue.js e TypeScript — cards de KPIs, filtros dinâmicos, quatro visualizações gráficas e tabela com paginação — além das telas de Horas, Consolidada, Composição de Custo, Evolução Temporal, Tabela-resumo de Validação, Indicador de Desvio Orçamentário e exibição da Data da Última Atualização. Na trilha de DevOps, estruturei toda a stack de monitoramento com Prometheus, Alertmanager e Grafana, além da pipeline de logs com Logstash, separando os ambientes dev e prod em Docker Compose distintos, e implementei os testes de carga e fumaça com K6 integrados ao pipeline de CI/CD.
 
@@ -1151,11 +1202,11 @@ Assim como no backend, esses ajustes garantiram que a aplicação frontend evolu
 <summary><strong>Hard Skills</strong></summary>
 <br>
 
-- **Vue.js** — Uso com autonomia  
-  Desenvolvimento da tela de Materiais com componentes modulares, filtros dinâmicos reativos e integração com API Django.
+- **Vue.js** — Referência  
+  Segundo semestre com o framework: desenvolvi as telas analíticas com componentes modulares, filtros dinâmicos reativos e integração com a API Django, e extraí os utilitários e o composable de exportação compartilhados por todas as telas.
 
-- **TypeScript** — Uso com autonomia  
-  Tipagem de interfaces, composables e serviços HTTP em todo o frontend.
+- **TypeScript** — Referência  
+  Tipagem de interfaces, composables e serviços HTTP em todo o frontend, com a padronização das definições de tipos da aplicação.
 
 - **Python / Django** — Uso com ajuda  
   Consumo e integração dos endpoints da API Django para alimentar os dashboards do frontend.
@@ -1164,10 +1215,10 @@ Assim como no backend, esses ajustes garantiram que a aplicação frontend evolu
   Configuração de dois ambientes Docker Compose (dev e prod) com separação de responsabilidades por serviço.
 
 - **Prometheus / Grafana** — Uso com autonomia  
-  Configuração de targets de scraping, regras de alerta e provisionamento automático de dashboards. Construção de dashboards customizados para ambientes de staging e produção, com acompanhamento de métricas-chave (throughput, latência, taxa de erros). Escrita de queries PromQL para consultas e visualizações específicas. Integração do fluxo de coleta e exportação de métricas ao pipeline de CI/CD, permitindo observabilidade contínua a cada deploy.
+  Configuração de targets de scraping, regras de alerta e provisionamento automático de dashboards. Construção de dashboards customizados para ambientes de homologação e produção, com acompanhamento de métricas-chave (vazão, latência, taxa de erros). Escrita de queries PromQL para consultas e visualizações específicas. Integração do fluxo de coleta e exportação de métricas ao pipeline de CI/CD, permitindo observabilidade contínua a cada implantação.
 
 - **K6** — Uso com autonomia  
-  Escrita de scripts de teste de carga e teste de fumaça (smoke tests), simulando cenários de uso com diferentes volumes de requisições. Definição de thresholds (limites) para métricas como tempo de resposta, taxa de erro e throughput. Integração dos testes ao pipeline de CI/CD, executando validações automatizadas a cada Pull Request antes da promoção para staging.
+  Escrita de scripts de teste de carga e teste de fumaça (smoke tests), simulando cenários de uso com diferentes volumes de requisições. Definição de thresholds (limites) para métricas como tempo de resposta, taxa de erro e vazão. Integração dos testes ao pipeline de CI/CD, executando validações automatizadas a cada Pull Request antes da promoção para homologação.
 
 - **GitHub Actions** — Uso com ajuda  
   Acompanhamento e documentação dos pipelines de CI/CD configurados no repositório.
@@ -1178,54 +1229,70 @@ Assim como no backend, esses ajustes garantiram que a aplicação frontend evolu
 <summary><strong>Soft Skills</strong></summary>
 <br>
 
-- **Organização**  
-  Mantive como prática constante documentar e testar todas as features que desenvolvi, mesmo sem ser a responsável principal pela trilha de qualidade. Para cada funcionalidade entregue, registrei os critérios de aceitação validados e as decisões técnicas tomadas — o que facilitou revisões de código e a continuidade por outros membros.
+- **Organização** — Uso com autonomia  
+  Mantive como prática constante documentar e testar todas as funcionalidades que desenvolvi, mesmo sem ser a responsável principal pela trilha de qualidade. Para cada funcionalidade entregue, registrei os critérios de aceitação validados e as decisões técnicas tomadas — o que facilitou revisões de código e a continuidade por outros membros.
 
-- **Resolução de problemas**  
+- **Resolução de problemas** — Uso com autonomia  
   Durante a configuração do Prometheus, os targets da aplicação Vue.js não estavam sendo reconhecidos pelo scraper. Analisei os logs do container, identifiquei que o endpoint de métricas não estava exposto na porta correta e ajustei a configuração do `prometheus.yml` para apontar para o endereço correto dentro da rede Docker, resolvendo o problema sem precisar alterar o código da aplicação.
 
-- **Trabalho em equipe**  
-  A separação entre os ambientes dev e prod no Docker Compose exigiu alinhamento com os responsáveis pelo backend Django e pelo banco PostgreSQL para garantir que as variáveis de ambiente e os volumes estivessem configurados de forma consistente. Criei um checklist compartilhado de configuração de ambiente, o que reduziu os erros de setup entre os membros do time.
+- **Trabalho em equipe** — Referência  
+  A separação entre os ambientes dev e prod no Docker Compose exigiu alinhamento com os responsáveis pelo backend Django e pelo banco PostgreSQL para garantir que as variáveis de ambiente e os volumes estivessem configurados de forma consistente. Criei um checklist compartilhado de configuração de ambiente, o que reduziu os erros de configuração de ambiente entre os membros do time.
 
 </details>
 </details>
 
 ---
+<a id="sem6"></a>
 
-# Akpedia (6º semestre)
+## Akpedia (6º semestre)
 
 ![Semestre](https://img.shields.io/badge/semestre-6%C2%BA%20%C2%B7%202026-FF69B4?logo=googledocs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?logo=vue.js&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL%20%2B%20pgvector-4169E1?logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![DevOps](https://img.shields.io/badge/DevOps-0A0A0A?logo=azuredevops&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 
 **Empresa Parceira:** Akaer — empresa brasileira de engenharia e tecnologia voltada aos setores aeronáutico, espacial e de defesa.
 
+> **Papel:** desenvolvedora, responsável pela trilha de ML (akpedia-ml) e apoio no backend (akpedia-server) · **Time:** Steam Ducks (5 pessoas) · **Sprints:** 3, precedidas de uma semana de planning · **Repositório:** [Steam-Ducks/akpedia](https://github.com/Steam-Ducks/akpedia)  
+> **Escopo entregue:** no ML, escolha do modelo de embedding, extração de texto e chunking, rota de análise com sugestão de título, descrição e categoria, worker de indexação e endpoint de resposta do chat; no backend, rota de arquivos, resposta de busca, fluxo de aprovação, permissões por setor, envio de e-mail, aviso de vazamento e recuperação de trechos para o chat.  
+> **Fora do meu escopo:** frontend (akpedia-client), cadastro e login com Keycloak, termos de uso e consentimento, área administrativa e auditoria, a primeira rota de processamento e a de embedding da consulta no akpedia-ml e a recuperação de documentos travados no worker, feitos por outros integrantes; papéis de Product Owner (Rafaella Cruz) e Scrum Master (Felipe Reis).  
+> **Divisão do trabalho:** para ganhar velocidade, o time dividiu as frentes pela facilidade de cada pessoa; fiquei responsável pelo ML e dei suporte no backend ao Carlos Daniel, responsável por ele.
+
 O Akpedia é uma solução automatizada para classificação de documentos técnicos, desenvolvida para organizar e facilitar o gerenciamento de grandes volumes de documentação ao longo do ciclo de vida dos projetos.
 
 <p align="center">
-  <img width="1920" height="527" alt="Akpedia" src="https://github.com/user-attachments/assets/5879473a-ee64-481d-b764-c46baafae1ad"/>
+  <img width="1920" height="527" alt="Akpedia" src="docs/6-akpedia/img/01.png"/>
   <br/><br/>
   <a href="https://github.com/Steam-Ducks/akpedia">
     <img src="https://img.shields.io/badge/Repositório-GitHub-FF69B4?logo=github&logoColor=white" alt="Repositório" />
   </a>
 </p>
 
+<p align="center">
+  <img width="32%" alt="Busca semântica do Akpedia" src="docs/6-akpedia/img/akpedia-busca.jpg" />
+  <img width="32%" alt="Visualizador do documento no Akpedia" src="docs/6-akpedia/img/akpedia-visualizador.jpg" />
+  <img width="32%" alt="Chat com IA do Akpedia citando a fonte" src="docs/6-akpedia/img/akpedia-chat.jpg" />
+  <br/>
+  <em>Busca semântica, visualizador do documento (servido pela rota de arquivo com suporte a <code>Range</code>) e chat que responde citando a fonte. Capturas do manual do usuário do projeto.</em>
+</p>
+
 <details>
   <summary>Detalhes do projeto</summary>
 
-![Brown Minimalist Welcome Message X_Twitter Header](https://github.com/user-attachments/assets/f3d75862-9269-4cc3-8754-7818520bc0f6)
+![Brown Minimalist Welcome Message X_Twitter Header](docs/comum/img/03.png)
 
 **Contexto:** Desenvolvimento de uma solução automatizada para classificação e organização de documentos técnicos da Akaer, facilitando o gerenciamento de grandes volumes de documentação ao longo do ciclo de vida dos projetos.
 
-**Problema:** A grande quantidade de documentos técnicos dificultava a organização, classificação e localização das informações. O processo manual demandava tempo e estava sujeito a inconsistências, tornando o gerenciamento da documentação menos eficiente.
+**Problema:** Os documentos técnicos ficavam espalhados em pastas e em formatos diferentes, como PDF, Word e Excel, e encontrar um arquivo dependia de saber o nome dele ou a palavra exata usada no texto. A classificação era manual, demorada e sujeita a inconsistências.
 
-**Solução:** Desenvolvimento do Akpedia, uma solução automatizada para classificação de documentos técnicos, permitindo organizar e categorizar documentos de forma mais eficiente. A plataforma integra recursos de processamento e gerenciamento documental para facilitar a consulta, organização e acompanhamento das informações ao longo dos projetos.
+**Solução:** Uma base de documentos com busca pelo sentido do texto (busca semântica), sugestão automática de título, descrição e categoria no envio, fluxo de aprovação, acesso por setor e um chat que responde às perguntas citando os documentos de onde tirou a resposta.
 
 <h2 align="center">Tecnologias</h2>
 
@@ -1234,21 +1301,24 @@ O Akpedia é uma solução automatizada para classificação de documentos técn
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL_+_pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 </p>
 
-<img width="930" height="163" alt="image" src="https://github.com/user-attachments/assets/fe45a5b8-5aa1-4589-880c-0f9ab8c7d89d" />
+<img width="930" height="163" alt="image" src="docs/comum/img/04.png" />
 
 
 <details>
-  <summary><strong>Trilha de Desenvolvimento</strong></summary>
+  <summary><h3>Trilha de Desenvolvimento</h3></summary>
 
 <details>
-  <summary><strong>Task: Fetch the document (Sprint1)</strong></summary>
+  <summary><strong>Tarefa: servir o arquivo do documento (Sprint 1)</strong></summary>
 
 Adicionei o endpoint `GET /api/v1/documents/{id}/file`, que serve o PDF armazenado com o media type registrado no documento e `Content-Disposition: inline`, para que abrir a URL no navegador exiba o arquivo em vez de baixá-lo.
 
@@ -1328,7 +1398,7 @@ Limitações conhecidas: `If-Range` não é tratado (teórico, já que nenhuma r
 </details>
 
 <details>
-  <summary><strong>Task: Include title and snippet in the search response (Sprint1)</strong></summary>
+  <summary><strong>Tarefa: incluir título e trecho na resposta de busca (Sprint 1)</strong></summary>
 
 Os resultados de busca agora carregam sete campos — formato do documento e a posição do chunk que deu match, além do que já existia:
 
@@ -1387,7 +1457,7 @@ private static final int SCORE = 6;
 </details>
 
 <details>
-  <summary><strong>Task: Create the default approver user (Sprint2)</strong></summary>
+  <summary><strong>Tarefa: criar o usuário aprovador padrão (Sprint 2)</strong></summary>
 
 Ainda não existe cadastro nem login, mas todo documento precisa de autor e toda aprovação precisa registrar quem aprovou. A migration `V5__seed_default_approver.sql` cria direto no banco um setor padrão e um único usuário, que é ao mesmo tempo autor dos uploads e aprovador. O id do setor vem de um `SELECT`, não de um `VALUES` fixo — num banco onde já existem setores, `Engenharia` não é necessariamente o id 1:
 
@@ -1438,7 +1508,7 @@ O README documenta o usuário como temporário (deve sair junto com a migration,
 </details>
 
 <details>
-  <summary><strong>Task: Pre-analysis route in akpedia-server (Sprint2)</strong></summary>
+  <summary><strong>Tarefa: rota de pré-análise no akpedia-server (Sprint 2)</strong></summary>
 
 Pela arquitetura, a tela de upload nunca conversa com o akpedia-ml. Criei o `POST /api/v1/documents/analyze`: o servidor recebe o arquivo, decide se o formato é aceito, converte para PDF, pergunta ao akpedia-ml e devolve sugestões que a tela pode reenviar direto no upload. **Nada é persistido** — uma análise abandonada não deixa rastro.
 
@@ -1507,7 +1577,7 @@ Só o "nunca respondeu" é traduzido: um documento que o akpedia-ml recusou ativ
 </details>
 
 <details>
-  <summary><strong>Task: Restrict search and listing to approved documents (Sprint2)</strong></summary>
+  <summary><strong>Tarefa: restringir busca e listagem a documentos aprovados (Sprint 2)</strong></summary>
 
 Com o novo fluxo de aprovação, documentos em revisão ou devolvidos apareceriam para todo mundo, porque a busca só deixava de fora os arquivados. Troquei a regra na query nativa da busca:
 
@@ -1539,11 +1609,11 @@ List<Document> findRecent(
 </details>
 
 <details>
-  <summary><strong>Task: List the author's submissions (Sprint2)</strong></summary>
+  <summary><strong>Tarefa: listar os envios do autor (Sprint 2)</strong></summary>
 
 Quem enviou um documento quer saber se ele já está disponível para os colegas e, se voltou, por quê. Criei o `GET /api/v1/documents/submissions?creatorId=`, paginado e ordenado por `created_at DESC` (com o id desempatando, para dois documentos enviados no mesmo instante não trocarem de página e um deles sumir). Sem `creatorId`, usa o usuário padrão.
 
-O status mostrado ao autor é derivado, mais grosso que o armazenado — ele não precisa da máquina de aprovação, só da resposta a "meus colegas já acham isso? se não, por quê?":
+O status mostrado ao autor é derivado e mais agregado que o armazenado — ele não precisa da máquina de aprovação, só da resposta a "meus colegas já acham isso? se não, por quê?":
 
 ```java
 public static SubmissionStatus of(DocumentStatus status, ProcessingStatus processingStatus) {
@@ -1560,7 +1630,7 @@ public static SubmissionStatus of(DocumentStatus status, ProcessingStatus proces
 }
 ```
 
-A task pedia três estados, mas aprovação sozinha não torna um documento encontrável: a indexação só começa depois dela. Chamar de `PUBLISHED` nesse meio-tempo faria o autor avisar os colegas de algo que eles ainda não acham, por isso separei `PROCESSING` e `INDEXING_FAILED`. Como o `switch` é exaustivo, um status novo no enum quebra a compilação em vez de cair num default silencioso.
+A tarefa pedia três estados, mas aprovação sozinha não torna um documento encontrável: a indexação só começa depois dela. Chamar de `PUBLISHED` nesse meio-tempo faria o autor avisar os colegas de algo que eles ainda não conseguem encontrar, por isso separei `PROCESSING` e `INDEXING_FAILED`. Como o `switch` é exaustivo, um status novo no enum quebra a compilação em vez de cair num default silencioso.
 
 `review_comment` e `reviewed_at` só aparecem num documento devolvido — um comentário deixado num documento que depois foi aprovado é histórico, não algo para o autor agir, e mostrado ao lado de `PUBLISHED` pareceria que ele ainda está devolvido:
 
@@ -1580,7 +1650,7 @@ Um `creatorId` inexistente responde 404 em vez de página vazia — que seria li
 </details>
 
 <details>
-  <summary><strong>Task: Approve or return a document from the review queue (Sprint2)</strong></summary>
+  <summary><strong>Tarefa: aprovar ou devolver um documento da fila de revisão (Sprint 2)</strong></summary>
 
 Criei as duas saídas do fluxo de revisão para um documento em `PENDING_APPROVAL`: `POST /api/v1/documents/{id}/approve`, em que o aprovador pode corrigir nome, descrição e categoria antes de aprovar, o que manda o documento para indexação; e `POST /api/v1/documents/{id}/reject`, que devolve ao autor com uma justificativa obrigatória. Qualquer outro status responde 409.
 
@@ -1623,7 +1693,7 @@ A checagem de `PENDING_APPROVAL` só se sustenta com o documento travado enquant
 Optional<Document> findForReview(@Param("id") Long id);
 ```
 
-O ponto central da task é *quando* o documento entra no Redis Stream `documents:processing`. Publicar dentro da transação faria um rollback deixar na fila um documento que voltou a ser `PENDING_APPROVAL`, e o worker indexaria algo que ninguém aprovou. Por isso a aprovação só publica um evento, e o `XADD` acontece num listener que roda depois do commit:
+O ponto central da tarefa é *quando* o documento entra no Redis Stream `documents:processing`. Publicar dentro da transação faria um rollback deixar na fila um documento que voltou a ser `PENDING_APPROVAL`, e o worker indexaria algo que ninguém aprovou. Por isso a aprovação só publica um evento, e o `XADD` acontece num listener que roda depois do commit:
 
 ```java
 @TransactionalEventListener(phase = TransactionPhase.AFTER_COMMIT)
@@ -1632,7 +1702,7 @@ public void onApproved(DocumentApprovedEvent event) {
 }
 ```
 
-Publicar depois do commit abre a brecha no sentido contrário: a aprovação foi salva, e o processo cai ou o Redis está fora antes de o id ser enviado. A task não cobria esse caso, mas sem ele um documento aprovado ficaria parado em `PROCESSING` para sempre, sem ninguém saber. Resolvi com a migration `V6__document_processing_enqueued_at.sql`: a coluna só é preenchida depois que o Redis aceitou o id, então a própria tabela `documents` funciona como outbox da fila. O índice parcial cobre só os documentos que ainda esperam envio, que são poucos a qualquer momento:
+Publicar depois do commit abre a brecha no sentido contrário: a aprovação foi salva, e o processo cai ou o Redis está fora antes de o id ser enviado. A tarefa não cobria esse caso, mas sem ele um documento aprovado ficaria parado em `PROCESSING` para sempre, sem ninguém saber. Resolvi com a migration `V6__document_processing_enqueued_at.sql`: a coluna só é preenchida depois que o Redis aceitou o id, então a própria tabela `documents` funciona como outbox da fila. O índice parcial cobre só os documentos que ainda esperam envio, que são poucos a qualquer momento:
 
 ```sql
 alter table documents
@@ -1696,7 +1766,7 @@ int deleteByDocumentId(@Param("documentId") Long documentId);
 </details>
 
 <details>
-  <summary><strong>Task: Hide documents of blocked categories (Sprint3)</strong></summary>
+  <summary><strong>Tarefa: ocultar documentos de categorias bloqueadas (Sprint 3)</strong></summary>
 
 Um funcionário nunca vê documento de uma categoria bloqueada para o setor dele, seja na busca, na listagem ou por link direto. Concentrei essa regra num único serviço, o `CategoryAccessService`, usado por todas as rotas que mostram documentos. Assim, uma categoria bloqueada para um setor fica bloqueada em todo lugar ao mesmo tempo:
 
@@ -1761,7 +1831,7 @@ public DocumentFileDescriptor describe(Long documentId, Viewer viewer) {
 }
 ```
 
-A task pedia só o 403, mas aplicar a regra a todo mundo quebraria dois fluxos que já existiam, então abri duas exceções. O autor sempre abre o próprio documento, porque um aprovador pode ter mudado ele para uma categoria que o setor do autor não vê. E um revisor abre documentos aguardando aprovação de qualquer categoria, porque a fila de revisão lista todos os pendentes e ele precisa ler para decidir. Depois de aprovado, a regra do setor vale para o revisor como para qualquer um:
+A tarefa pedia só o 403, mas aplicar a regra a todo mundo quebraria dois fluxos que já existiam, então abri duas exceções. O autor sempre abre o próprio documento, porque um aprovador pode ter mudado ele para uma categoria que o setor do autor não vê. E um revisor abre documentos aguardando aprovação de qualquer categoria, porque a fila de revisão lista todos os pendentes e ele precisa ler para decidir. Depois de aprovado, a regra do setor vale para o revisor como para qualquer um:
 
 ```java
 public void checkCanOpen(Document document, Viewer viewer) {
@@ -1782,7 +1852,7 @@ O bloqueio responde `403 category_forbidden` com o formato de erro da API. Teste
 </details>
 
 <details>
-  <summary><strong>Task: Send e-mail through SMTP (Sprint3)</strong></summary>
+  <summary><strong>Tarefa: enviar e-mail por SMTP (Sprint 3)</strong></summary>
 
 O aviso de vazamento de dados chega por e-mail, e o servidor ainda não mandava e-mail nenhum. Adicionei o `spring-boot-starter-mail`, com as variáveis `MAIL_*` no `application.yml` e no `.env.example`, e um Mailpit no `docker-compose.yml` como servidor SMTP de teste. Ele guarda tudo o que recebe, não entrega nada, e mostra os e-mails em `http://localhost:8025`:
 
@@ -1874,9 +1944,9 @@ Testes: `MailServiceTest` (15), `MailServiceFailureTest` (8, incluindo um destin
 </details>
 
 <details>
-  <summary><strong>Documento: Texto do aviso de vazamento de dados (Sprint3)</strong></summary>
+  <summary><strong>Documento: texto do aviso de vazamento de dados (Sprint 3)</strong></summary>
 
-Escrevi o texto do e-mail que avisa os funcionários quando um incidente de segurança envolve os dados pessoais deles no Akpedia. Não é código: o texto aprovado vira o template que a task de back-end do aviso de vazamento devolve, e o `MailService` (AKP-72) envia. O documento foi revisado e aprovado pela PO no Jira.
+Escrevi o texto do e-mail que avisa os funcionários quando um incidente de segurança envolve os dados pessoais deles no Akpedia. Não é código: o texto aprovado vira o template que a tarefa de back-end do aviso de vazamento devolve, e o `MailService` (AKP-72) envia. O documento foi revisado e aprovado pela PO no Jira.
 
 Em vez de escrever um aviso genérico, montei o texto a partir do que a lei exige. A Resolução CD/ANPD nº 15/2024 (art. 9º) lista o que a comunicação ao titular precisa conter, e cada seção do e-mail corresponde a um desses incisos:
 
@@ -1925,7 +1995,7 @@ Por fim, registrei as decisões que dependiam de outras pessoas e não cabia a m
 </details>
 
 <details>
-  <summary><strong>Task: Retrieve the closest passages for the chat (Sprint3)</strong></summary>
+  <summary><strong>Tarefa: recuperar os trechos mais próximos para o chat (Sprint 3)</strong></summary>
 
 O chat só responde com documentos que a pessoa pode ver. A busca que já existia devolve um trecho por documento, porque mostra um card por resultado. O chat precisa de outra coisa: os k trechos mais próximos da pergunta, mesmo que vários sejam do mesmo documento. Criei o `EmbeddingRepository.findTopChunks` para isso, com o mesmo filtro da busca (documento aprovado, indexado, pelo mesmo modelo e numa categoria permitida):
 
@@ -2002,7 +2072,7 @@ Testes: `ChatPassagesQueryTest` (5, contra o Postgres, incluindo vários trechos
 </details>
 
 <details>
-  <summary><strong>Task: Answer chat questions with their sources (Sprint3)</strong></summary>
+  <summary><strong>Tarefa: responder às perguntas do chat com as fontes (Sprint 3)</strong></summary>
 
 O funcionário faz uma pergunta e recebe uma resposta curta com as fontes. Criei o `POST /api/v1/chat`: o servidor busca os trechos que a pessoa pode ver (AKP-68), manda para o akpedia-ml escrever a resposta (AKP-85) e devolve a resposta com os documentos citados. Quando nenhum trecho passa do limite mínimo, a resposta é `found: false` sem chamar o modelo de linguagem, que não teria de onde responder e é a parte lenta:
 
@@ -2069,7 +2139,7 @@ Testes: `ChatServiceTest` (7, incluindo o modelo não ser chamado sem trechos e 
 </details>
 
 <details>
-  <summary><strong>Task: Send the data breach notice once ANPD is informed (Sprint3)</strong></summary>
+  <summary><strong>Tarefa: enviar o aviso de vazamento após a comunicação à ANPD (Sprint 3)</strong></summary>
 
 A Akaer avisa os funcionários afetados por um incidente de segurança, dizendo que a ANPD foi comunicada e quais medidas estão em andamento (LGPD, art. 48). Criei as rotas de admin para isso, com o envio feito pelo `MailService` (AKP-72):
 
@@ -2152,29 +2222,29 @@ Testes: `BreachNoticeServiceTest` (13, incluindo o 422 sem confirmação da ANPD
 </details>
 
 <details>
-  <summary><strong>Trilha ML</strong></summary>
+  <summary><h3>Trilha de ML</h3></summary>
 
 <details>
-  <summary><strong>Decisão: Modelo de Embedding (Sprint1)</strong></summary>
+  <summary><strong>Decisão: modelo de embedding (Sprint 1)</strong></summary>
 
 Decisão de arquitetura: modelo de embedding para busca semântica — Akpedia
 
-Fiquei responsável por pesquisar e comparar os modelos abertos disponíveis para essa tarefa. Em vez de me basear só em benchmarks genéricos em inglês, usei estudos recentes de avaliação nativa em português (MTEB-PT/MTEB-BR) para não escolher um modelo que parece bom "no geral" mas performa mal na língua real do produto. Avaliei seis candidatos (e5-small, granite-embedding-97m-r2, mpnet-base-v2, BGE-M3, BERTimbau-large e Qwen3-Embedding) em quatro critérios: qualidade de recuperação em português, tamanho, velocidade sem GPU (requisito real do projeto) e licença de uso.
+Fiquei responsável por pesquisar e comparar os modelos abertos disponíveis para essa tarefa. Em vez de me basear só em benchmarks genéricos em inglês, usei estudos recentes de avaliação nativa em português (MTEB-PT/MTEB-BR) para não escolher um modelo que parece bom "no geral" mas tem desempenho ruim na língua real do produto. Avaliei seis candidatos (e5-small, granite-embedding-97m-r2, mpnet-base-v2, BGE-M3, BERTimbau-large e Qwen3-Embedding) em quatro critérios: qualidade de recuperação em português, tamanho, velocidade sem GPU (requisito real do projeto) e licença de uso.
 
-<img width="1351" height="597" alt="image" src="https://github.com/user-attachments/assets/408ed6d8-246d-4ae7-b2ec-642447bfeda8" />
+<img width="1351" height="597" alt="image" src="docs/6-akpedia/img/02.png" />
 
-Documentei a decisão final — multilingual-e5-small, por equilibrar qualidade validada em PT com o melhor desempenho em CPU e licença MIT — incluindo o raciocínio técnico, os trade-offs de cada alternativa descartada e um detalhe de implementação que passaria despercebido: o modelo exige codificação assimétrica (prefixos query:/passage:), então documentei essa regra para virar requisito explícito nas tasks de indexação e de busca.
+Documentei a decisão final — multilingual-e5-small, por equilibrar qualidade validada em PT com o melhor desempenho em CPU e licença MIT — incluindo o raciocínio técnico, os prós e contras de cada alternativa descartada e um detalhe de implementação que passaria despercebido: o modelo exige codificação assimétrica (prefixos query:/passage:), então documentei essa regra para virar requisito explícito nas tarefas de indexação e de busca.
 
-<img width="1353" height="593" alt="image" src="https://github.com/user-attachments/assets/1f4b9dd4-82d0-42de-9f81-08746c7b4154" />
+<img width="1353" height="593" alt="image" src="docs/6-akpedia/img/03.png" />
 
 Entreguei o resultado em duas versões: um documento técnico em Markdown para o repositório, e uma versão visual em HTML seguindo a identidade da marca do produto (cores, tipografia e componentes do próprio Akpedia), com um glossário para tornar os termos técnicos acessíveis a quem não é da área de IA.
 
-<img width="1352" height="598" alt="image" src="https://github.com/user-attachments/assets/fca6e2ce-e080-430a-8fe1-7975201f3034" />
+<img width="1352" height="598" alt="image" src="docs/6-akpedia/img/04.png" />
 
 </details>
 
 <details>
-  <summary><strong>Task: Split the text into chunks (Sprint1)</strong></summary>
+  <summary><strong>Tarefa: dividir o texto em trechos (chunks) (Sprint 1)</strong></summary>
 
 `split_text(text, chunk_size=1000, chunk_overlap=200) -> list[str]`, em `app.documents`. O texto é dividido em frases primeiro; quebras de linha simples viram espaço, porque texto de PDF traz uma quebra por linha visual, não por frase:
 
@@ -2239,7 +2309,7 @@ Medido em caracteres, não tokens, para não acoplar ao tokenizador do modelo �
 </details>
 
 <details>
-  <summary><strong>Task: Read the text inside the files (Sprint1)</strong></summary>
+  <summary><strong>Tarefa: ler o texto dos arquivos (Sprint 1)</strong></summary>
 
 Pacote `app.documents`, ponto de entrada único, contrato abstrato para cada formato:
 
@@ -2297,7 +2367,7 @@ def resolve(self, *, filename: str | None = None, media_type: str | None = None)
 </details>
 
 <details>
-  <summary><strong>Task: Analyze the document and suggest title, description and category (Sprint2)</strong></summary>
+  <summary><strong>Tarefa: analisar o documento e sugerir título, descrição e categoria (Sprint 2)</strong></summary>
 
 Quando o usuário escolhe um arquivo para enviar, o formulário vem preenchido com título, descrição e categoria. Criei o `POST /api/v1/documents/analyze` no akpedia-ml: não persiste nada, não devolve embeddings e não altera o `/process`. O texto continua vindo do mesmo extrator do `/process` (pypdf); o PyMuPDF entra só para o que o pypdf joga fora — título do `/Info`, número de páginas, tamanho de fonte, posição e limites de parágrafo:
 
@@ -2365,7 +2435,7 @@ return [
 
 **Descrição**: primeiro parágrafo com pelo menos 40 caracteres que não seja o título, preferindo um que leia como prosa (a maioria das palavras em minúscula) a um cabeçalho de capa, cortado em 500 caracteres no limite de palavra.
 
-**Categoria**: até 20 chunks amostrados *espalhados pelo documento* — pegar os primeiros classificaria um documento longo só pela capa, sumário e introdução —, embedados com o mesmo prefixo `passage:` do `/process`. A média é renormalizada, porque a média de vetores unitários é mais curta que 1 e o produto escalar deixaria de ser a similaridade de cosseno:
+**Categoria**: até 20 chunks amostrados *espalhados pelo documento* (pegar os primeiros classificaria um documento longo só pela capa, pelo sumário e pela introdução), embedados com o mesmo prefixo `passage:` do `/process`. A média é renormalizada, porque a média de vetores unitários é mais curta que 1 e o produto escalar deixaria de ser a similaridade de cosseno:
 
 ```python
 def sample_chunks(chunks: Sequence[str], limit: int) -> list[str]:
@@ -2398,7 +2468,7 @@ def score(self, document: np.ndarray, *, temperature: float) -> CategoryScores:
     )
 ```
 
-Os centróides são gerados por `scripts/build_centroids.py` a partir de um `manifest.csv` de documentos rotulados, embedando cada um exatamente como a rota faz, e salvos em `data/categories/centroids.npz`. Sem o arquivo, a rota responde 200 com `category: null` (estado esperado enquanto não há base rotulada); um arquivo que existe mas está malformado é erro de deploy e falha alto em vez de ser ignorado:
+Os centróides são gerados por `scripts/build_centroids.py` a partir de um `manifest.csv` de documentos rotulados, embedando cada um exatamente como a rota faz, e salvos em `data/categories/centroids.npz`. Sem o arquivo, a rota responde 200 com `category: null` (estado esperado enquanto não há base rotulada); um arquivo que existe mas está malformado é erro de implantação e falha alto em vez de ser ignorado:
 
 ```python
 def load_centroids(path: Path) -> CategoryCentroids | None:
@@ -2414,7 +2484,7 @@ def load_centroids(path: Path) -> CategoryCentroids | None:
 </details>
 
 <details>
-  <summary><strong>Task: Background indexing worker (Sprint2)</strong></summary>
+  <summary><strong>Tarefa: worker de indexação em segundo plano (Sprint 2)</strong></summary>
 
 A indexação, que antes acontecia no upload, passou a rodar depois da aprovação, num processo em segundo plano que tira documentos de uma fila um por um. Criei o `app/worker.py` (`python -m app.worker`): ele consome o Redis Stream `documents:processing` por um consumer group, baixa o PDF do servidor, roda o mesmo pipeline do `/process` (extração, chunking, embedding) e devolve o resultado no formato da resposta do `/process`. Qualquer falha é reportada ao servidor em vez de derrubar o worker:
 
@@ -2502,7 +2572,7 @@ worker:
 </details>
 
 <details>
-  <summary><strong>Task: Chat answer endpoint citing source passages (Sprint3)</strong></summary>
+  <summary><strong>Tarefa: endpoint de resposta do chat com citação dos trechos (Sprint 3)</strong></summary>
 
 Criei o `POST /api/v1/chat/answer` no akpedia-ml. Ele recebe a pergunta e os trechos já recuperados e filtrados pelo servidor, e devolve uma resposta curta em português que cita os documentos de onde veio. O serviço não lê o banco nem aplica permissões: os trechos chegam prontos, e ele só escreve a resposta. O contrato usa camelCase, que é como o akpedia-server fala:
 
@@ -2597,16 +2667,16 @@ Testes: `test_chat_answer.py` (24), cobrindo citações, `found: false`, trechos
 <details>
   <summary><strong>Apresentação do TG</strong></summary>
 
-  Como tema para a apresentação do TG, foi escolhido o conteúdo de IA Preditiva desenvolvido no ultimo semestre, considerando a afinidade e a experiência adquirida com o tema aprovado pela banca no dia 09/12/2026.
+  Escolhi como tema da apresentação do TG o conteúdo de IA Preditiva desenvolvido no último semestre, pela afinidade e pela experiência que adquiri com ele. A apresentação foi feita e aprovada pela banca em 09/12/2026.
 
-  **Materiais, documentação e artigo:** [Repositório Akpedia – GitHub](https://github.com/mariinetic/portfolio-tgbd-fatec/tree/main/docs/6-akpedia)
+  **Materiais:** [apresentação do TG](https://htmlpreview.github.io/?https://github.com/mariinetic/portfolio-tgbd-fatec/blob/main/docs/6-akpedia/apresentacao-tg-akpedia.html), [mapa do serviço akpedia-ml](https://htmlpreview.github.io/?https://github.com/mariinetic/portfolio-tgbd-fatec/blob/main/docs/6-akpedia/mapa-akpedia-ml.html) e [pasta com todos os arquivos](https://github.com/mariinetic/portfolio-tgbd-fatec/tree/main/docs/6-akpedia).
 
 </details>
 
 
-<img width="933" height="153" alt="image" src="https://github.com/user-attachments/assets/051ad8aa-9248-4dee-804f-7dcf9d5fb227" />
+<img width="933" height="153" alt="image" src="docs/comum/img/05.png" />
 
-**Contribuições Pessoais:**
+**Contribuições Pessoais:** Fui a responsável pela trilha de ML (akpedia-ml, em Python) e dei suporte no backend (akpedia-server, em Java com Spring Boot), que estava sob a responsabilidade do Carlos Daniel. Na Sprint 1, defini o modelo de embedding, comparando seis candidatos em avaliações nativas em português e registrando a regra da codificação assimétrica `query:`/`passage:`; implementei a extração de texto dos PDFs e o chunking por frases com sobreposição; e, no servidor, criei a rota que serve o arquivo do documento com cache e requisições `Range` e acrescentei formato, trecho e posição do chunk à resposta de busca. Na Sprint 2, montei o fluxo de aprovação: o usuário aprovador padrão, a aprovação e a devolução de documentos com envio à fila do Redis só depois do commit e reenvio automático, a restrição da busca e da listagem a documentos aprovados e a listagem de envios do autor. No ML, criei a rota de análise que sugere título, descrição e categoria, ligada ao servidor pela rota de pré-análise, e o worker de indexação em segundo plano. Na Sprint 3, apliquei as permissões por setor, escondendo categorias bloqueadas na busca, na listagem e no link direto; implementei o envio de e-mail por SMTP e o aviso de vazamento de dados, cujo texto escrevi a partir da Resolução CD/ANPD nº 15/2024; e construí o chat com RAG de ponta a ponta: a recuperação dos trechos permitidos no servidor, o endpoint que responde com as fontes e devolve `503` quando o modelo falha, e o prompt no akpedia-ml que só aceita respostas com citação válida.
 
 <details>
 <summary><strong>Hard Skills</strong></summary>
@@ -2615,17 +2685,23 @@ Testes: `test_chat_answer.py` (24), cobrindo citações, `found: false`, trechos
 * **Machine Learning / Inteligência Artificial** — Uso com autonomia
   Aplicação dos conhecimentos adquiridos anteriormente em ML e IA na definição da solução de busca semântica do Akpedia. Fiquei responsável por pesquisar e comparar diferentes modelos de embedding disponíveis, considerando critérios como qualidade de recuperação em português, tamanho do modelo, desempenho em CPU e licença de uso. A análise envolveu modelos como `multilingual-e5-small`, `BGE-M3`, `BERTimbau-large`, `mpnet-base-v2`, `granite-embedding-97m-r2` e `Qwen3-Embedding`, utilizando avaliações específicas para português como referência.
 
-* **Embeddings e Busca Semântica** — Uso com autonomia
+* **Embeddings e Busca Semântica** — Referência
   Aprofundamento e aplicação prática do conceito de embeddings para representar documentos e consultas em um espaço vetorial, permitindo realizar buscas por similaridade sem depender exclusivamente de correspondência de palavras-chave. Também analisei as particularidades do modelo escolhido, incluindo o uso de codificação assimétrica com os prefixos `query:` e `passage:`, documentando essa regra como parte dos requisitos técnicos da solução.
 
 * **Processamento de documentos para RAG** — Uso com autonomia
-  Desenvolvimento da etapa de preparação dos documentos para a futura busca semântica, incluindo extração de texto de PDFs e divisão do conteúdo em chunks. Implementei uma estratégia de chunking baseada em frases, com sobreposição entre os chunks e tratamento específico para frases que ultrapassam o tamanho máximo definido. Essa estrutura prepara o conteúdo para a geração dos embeddings e posterior recuperação durante a busca.
+  Desenvolvimento da etapa de preparação dos documentos para a busca semântica e o chat, incluindo extração de texto de PDFs e divisão do conteúdo em chunks. Implementei uma estratégia de chunking baseada em frases, com sobreposição entre os chunks e tratamento específico para frases que ultrapassam o tamanho máximo definido. Essa estrutura prepara o conteúdo para a geração dos embeddings e posterior recuperação durante a busca.
 
 * **Python** — Uso com autonomia
   Desenvolvimento das funcionalidades relacionadas ao processamento de documentos e preparação dos dados para ML, utilizando Python para extração de texto, normalização, chunking e organização da arquitetura de extensibilidade dos extratores.
 
 * **Java / Spring Boot** — Uso com autonomia
-  Desenvolvimento de endpoints relacionados ao gerenciamento e consulta dos documentos, incluindo a implementação da rota para recuperação dos arquivos armazenados e melhorias no contrato da resposta de busca, com informações como `mime_type`, `matched_chunk` e `chunk_index`.
+  No suporte ao backend, desenvolvi no akpedia-server a rota de arquivos com cache e `Range`, o contrato da resposta de busca, o fluxo de aprovação com lock pessimista e publicação na fila depois do commit, as permissões por categoria, o `MailService` e as rotas do chat e do aviso de vazamento, sempre com testes de unidade, de consulta e de fluxo completo.
+
+* **Engenharia de prompts** — Uso com autonomia
+  Escrevi o prompt do chat com regras de citação obrigatória e de resposta `SEM_RESPOSTA`, protegi o prompt contra instruções escondidas nos documentos, cortei os trechos por estimativa de tokens antes de enviar ao Ollama e validei as citações devolvidas pelo modelo, descartando números inventados.
+
+* **Segurança de aplicação** — Uso com autonomia
+  Apliquei as permissões por setor em busca, listagem e link direto, sem cache; impedi injeção de cabeçalhos no assunto dos e-mails; mascarei endereços nos logs; deixei credenciais fora do código, em variáveis de ambiente; e garanti que o chat nunca cite um documento que a pessoa não pode ver.
 
 * **Arquitetura e decisões técnicas de ML** — Uso com autonomia
   Documentação e justificativa da escolha do modelo de embedding, considerando não apenas métricas de benchmark, mas também as restrições reais do projeto, como execução em CPU, idioma dos documentos e licença. A decisão foi registrada em um documento técnico e também em uma versão visual, permitindo comunicar a escolha tanto para pessoas técnicas quanto para integrantes sem conhecimento aprofundado em IA.
@@ -2636,17 +2712,17 @@ Testes: `test_chat_answer.py` (24), cobrindo citações, `found: false`, trechos
 <details>
   <summary><strong>Soft Skills</strong></summary>
 
-* **Trabalho em equipe**
-  Desde o início da sprint, o time conseguiu manter uma boa divisão das responsabilidades, com cada integrante contribuindo com sua parte sem sobrecarregar os demais. Houve colaboração e alinhamento durante o desenvolvimento, principalmente quando surgiram dúvidas ou pontos que dependiam de mais de uma pessoa. Essa dinâmica contribuiu para que as atividades avançassem de forma equilibrada e para que todos conseguissem participar ativamente da entrega.
+* **Comunicação** — Referência
+  Apresentei a entrega da Sprint 1 ao cliente, expliquei o que havia sido desenvolvido e conduzi a validação, ouvindo os retornos e esclarecendo dúvidas na hora. Na decisão do modelo de embedding, além do documento técnico, fiz uma versão visual com glossário para que os integrantes sem formação em IA entendessem a escolha; a regra dos prefixos `query:`/`passage:` que registrei ali virou requisito nas tarefas de indexação e de busca do time.
 
-* **Responsabilidade**
-  Durante a sprint, cada integrante demonstrou comprometimento com as tarefas que assumiu, buscando cumprir os prazos e garantir que sua parte estivesse pronta para a entrega final. Essa responsabilidade individual teve impacto direto no resultado coletivo, já que o andamento de cada atividade dependia do comprometimento dos demais. Conseguimos chegar à apresentação com a entrega preparada para ser apresentada e validada pelo cliente.
+* **Trabalho em equipe** — Uso com autonomia
+  Trabalhei dos dois lados do contrato entre o akpedia-server e o akpedia-ml, então cuidei para que os dois concordassem: quando o ML passou a responder `category: null` sem centróides, alinhei o DTO do servidor num segundo commit. Também incorporei as revisões dos colegas: no PR do worker, a revisão apontou o caso da mensagem pendente que nunca seria relida, e implementei a retomada com `XCLAIM` e o limite de entregas; no `MailService`, o Carlos Daniel corrigiu a máscara de endereços inválidos e o README.
 
-* **Comunicação**
-  A apresentação da primeira sprint foi uma oportunidade importante para desenvolver a comunicação com o cliente. Apresentei a entrega, expliquei o que havia sido desenvolvido e acompanhei o processo de validação junto ao cliente. Além de apresentar as funcionalidades, foi necessário ouvir os retornos e esclarecer possíveis dúvidas, tornando o contato mais próximo e permitindo entender diretamente a percepção do cliente sobre o resultado entregue.
+* **Responsabilidade** — Uso com autonomia
+  Assumi casos que a tarefa não cobria quando deixá-los abertos teria custo para o usuário. No fluxo de aprovação, um documento aprovado ficaria parado em `PROCESSING` para sempre se o Redis caísse logo depois do commit; criei a coluna `processing_enqueued_at` e o reenvio agendado, e cobri o Redis fora do ar nos testes de fluxo completo.
 
-* **Maturidade profissional**
-  Ao longo da sprint, o time demonstrou maturidade na forma de trabalhar e lidar com as responsabilidades. Cada integrante conseguiu assumir suas atividades, respeitar o espaço e o trabalho dos demais e contribuir para o objetivo comum. Também houve uma postura profissional durante a apresentação e a validação com o cliente, entendendo os feedbacks como parte natural do processo de desenvolvimento e mantendo o foco na qualidade da entrega.
+* **Maturidade profissional** — Uso com autonomia
+  Separei o que era decisão minha do que dependia de outras pessoas. No texto do aviso de vazamento, em vez de supor respostas, registrei como pendências quem seria o encarregado de dados, onde publicar o aviso para quem não tem e-mail válido e se a regra de prazo em dobro se aplicava à empresa, que precisava ser confirmada com o Jurídico. Na tarefa de categorias bloqueadas, percebi que aplicar o 403 a todos quebraria dois fluxos que já existiam, abri as duas exceções e documentei o motivo de cada uma.
 
 </details>
 
@@ -2654,6 +2730,6 @@ Testes: `test_chat_answer.py` (24), cobrindo citações, `found: false`, trechos
 
 ---
 
-<img  width="1500" height="500" alt="image" src="https://github.com/user-attachments/assets/06b871fe-e34e-4666-8aa8-d05ef11176e5" />
+<img  width="1500" height="500" alt="image" src="docs/6-akpedia/img/05.png" />
 
 
